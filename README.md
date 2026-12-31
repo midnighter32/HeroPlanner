@@ -6,6 +6,8 @@ Automatic hero progression and build planner for **Mount & Blade II: Bannerlord*
 
 **Steam Workshop:** https://steamcommunity.com/sharedfiles/filedetails/?id=3867275276
 
+**Full Mod Description & Screenshots / Подробное описание со скриншотами:** [English](docs/OVERVIEW.md) | [Русский](docs/OVERVIEW_RU.md)
+
 ---
 
 ## Features / Основные возможности
