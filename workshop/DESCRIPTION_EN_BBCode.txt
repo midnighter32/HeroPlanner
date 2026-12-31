@@ -54,6 +54,7 @@ Tired of constantly reopening the Character screen to remember each companion's 
 [*] [b]Save Compatibility:[/b] Safe to add mid-campaign. Removing the mod leaves all already-acquired stats, focus, and perks intact.
 [*] [b]Templates Folder:[/b] [code]Documents\Mount and Blade II Bannerlord\Configs\HeroPlanner[/code] ([i]Import[/i] and [i]Export[/i] subfolders for sharing).
 [*] [b]Bannerlord Coop Support:[/b] Includes a dedicated sync bridge for [b]Coop v0.1.9[/b] (server-authoritative execution; load HeroPlanner after Coop).
+[*] [b]Source Code (GitHub):[/b] [url=https://github.com/midnighter32/HeroPlanner]https://github.com/midnighter32/HeroPlanner[/url]
 [/list]
 
 [img]https://images.steamusercontent.com/ugc/12110707386622552714/BBC85A41BCB042ED41F298BB1DCDB6FEE147A5B1/[/img]

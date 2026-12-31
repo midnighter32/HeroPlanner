@@ -52,6 +52,7 @@
 [*] [b]Сохранения:[/b] безопасно добавлять в текущую кампанию; при удалении мода всё прокачанное остаётся.
 [*] [b]Шаблоны:[/b] [code]Documents\Mount and Blade II Bannerlord\Configs\HeroPlanner[/code] ([i]Import[/i] / [i]Export[/i]).
 [*] [b]Bannerlord Coop:[/b] встроен мост синхронизации для [b]Coop v0.1.9[/b] (ставьте HeroPlanner после Coop).
+[*] [b]Исходный код (GitHub):[/b] [url=https://github.com/midnighter32/HeroPlanner]https://github.com/midnighter32/HeroPlanner[/url]
 [/list]
 
 [img]https://images.steamusercontent.com/ugc/12110707386622552714/BBC85A41BCB042ED41F298BB1DCDB6FEE147A5B1/[/img]
