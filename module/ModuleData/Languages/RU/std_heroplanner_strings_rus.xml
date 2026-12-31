@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Русский" />
+  </tags>
+  <strings>
+    <string id="str_coop_heroplanner_open_plan" text="План развития" />
+    <string id="str_coop_heroplanner_reset_branch" text="Сбросить ветку" />
+    <string id="str_coop_heroplanner_unsaved_vanilla_title" text="Несохранённые изменения" />
+    <string id="str_coop_heroplanner_unsaved_vanilla_body" text="Сначала примените или отмените текущие изменения экрана развития перед открытием плана." />
+    <string id="str_coop_heroplanner_stale_manual_title" text="Герой обновился" />
+    <string id="str_coop_heroplanner_stale_manual_body" text="Характеристики или перки этого героя изменились, пока у вас были несохранённые ручные правки. Обновите экран героя перед применением изменений." />
+    <string id="str_coop_heroplanner_refresh_hero" text="Обновить" />
+    <string id="str_coop_heroplanner_pending_save" text="Сохранение плана..." />
+    <string id="str_coop_heroplanner_coop_blocked" text="HeroPlanner отключён: интеграция Coop v0.1.9 недоступна ({REASON})." />
+    <string id="str_coop_heroplanner_editor_title" text="План развития: {HERO_NAME}" />
+    <string id="str_coop_heroplanner_min_level" text="Мин. уровень: {LEVEL}" />
+    <string id="str_coop_heroplanner_min_level_hint" text="Минимум по очкам без лишних вложений, бонусов происхождения и порогов перков; не обещает этот уровень конкретному герою." />
+    <string id="str_coop_heroplanner_attr_counter" text="Характеристики: {COUNT}" />
+    <string id="str_coop_heroplanner_focus_counter" text="Фокус: {COUNT}" />
+    <string id="str_coop_heroplanner_perk_counter" text="Перки: {COUNT}" />
+    <string id="str_coop_heroplanner_templates" text="Шаблоны" />
+    <string id="str_coop_heroplanner_load_template" text="Загрузить" />
+    <string id="str_coop_heroplanner_save_template" text="Сохранить как шаблон" />
+    <string id="str_coop_heroplanner_copy_hero" text="Взять за основу героя" />
+    <string id="str_coop_heroplanner_save_branch" text="Сохранить ветку" />
+    <string id="str_coop_heroplanner_insert_branch" text="Вставить ветку" />
+    <string id="str_coop_heroplanner_select_all_top" text="Все верхние" />
+    <string id="str_coop_heroplanner_select_all_bottom" text="Все нижние" />
+    <string id="str_coop_heroplanner_clear_branch" text="Очистить ветку" />
+    <string id="str_coop_heroplanner_history" text="История" />
+    <string id="str_coop_heroplanner_remove_plan" text="Снять план" />
+    <string id="str_coop_heroplanner_cancel" text="Отмена" />
+    <string id="str_coop_heroplanner_save" text="Сохранить" />
+    <string id="str_coop_heroplanner_confirm" text="Подтвердить" />
+    <string id="str_coop_heroplanner_close" text="Закрыть" />
+    <string id="str_coop_heroplanner_back" text="Назад" />
+    <string id="str_coop_heroplanner_mode_ordered" text="По порядку" />
+    <string id="str_coop_heroplanner_mode_smart" text="Умно" />
+    <string id="str_coop_heroplanner_attr_queue" text="Очередь характеристик ({COUNT})" />
+    <string id="str_coop_heroplanner_focus_queue" text="Очередь фокуса ({COUNT})" />
+    <string id="str_coop_heroplanner_move_up" text="Вверх" />
+    <string id="str_coop_heroplanner_move_down" text="Вниз" />
+    <string id="str_coop_heroplanner_delete" text="Удалить" />
+    <string id="str_coop_heroplanner_duplicate" text="Дублировать" />
+    <string id="str_coop_heroplanner_import" text="Импорт" />
+    <string id="str_coop_heroplanner_export" text="Экспорт" />
+    <string id="str_coop_heroplanner_rename" text="Переименовать" />
+    <string id="str_coop_heroplanner_replace" text="Заменить" />
+    <string id="str_coop_heroplanner_perk_unreachable" text="Требуется навык {REQUIRED}. Расчётный потолок — {CEILING} при текущих целях характеристик и фокуса." />
+    <string id="str_coop_heroplanner_portable_check_title" text="Шаблон зависит от значений героя" />
+    <string id="str_coop_heroplanner_portable_check_body" text="Некоторые отмеченные перки опираются на уже имеющиеся значения героя. Включить фактические характеристики и фокус героя в копию шаблона или вернуться в редактор?" />
+    <string id="str_coop_heroplanner_portable_include_hero" text="Взять за основу героя" />
+    <string id="str_coop_heroplanner_discard_title" text="Отбросить изменения?" />
+    <string id="str_coop_heroplanner_discard_body" text="Есть несохранённые правки черновика. Отбросить их?" />
+    <string id="str_coop_heroplanner_delete_template_title" text="Удалить шаблон?" />
+    <string id="str_coop_heroplanner_delete_template_body" text="Удалить шаблон «{NAME}»? Уже назначенные планы героев не изменятся." />
+    <string id="str_coop_heroplanner_name_conflict_title" text="Имя уже используется" />
+    <string id="str_coop_heroplanner_name_conflict_body" text="Шаблон с именем «{NAME}» уже существует. Заменить его или выбрать другое имя?" />
+    <string id="str_coop_heroplanner_empty_plan_error" text="Нельзя активировать пустой план. Добавьте хотя бы одну цель по характеристике, фокусу или перку." />
+    <string id="str_coop_heroplanner_invalid_plan_error" text="Некорректный план: {REASON}" />
+    <string id="str_coop_heroplanner_unknown_ids_warning" text="Сохранённый план содержит неизвестные ID ({IDS}). Исправьте план перед продолжением." />
+    <string id="str_coop_heroplanner_corrupted_state" text="Сохранённые данные плана повреждены и приостановлены до явной замены." />
+    <string id="str_coop_heroplanner_conflict_title" text="Конфликты перков" />
+    <string id="str_coop_heroplanner_conflict_keep" text="Оставить" />
+    <string id="str_coop_heroplanner_conflict_reset" text="Сбросить" />
+    <string id="str_coop_heroplanner_reset_confirm_title" text="Подтвердить платный сброс перков" />
+    <string id="str_coop_heroplanner_reset_warning" text="Сбрасывается вся ветка навыка. Неотмеченные перки не вернутся. Свободные очки фокуса и характеристик не возвращаются." />
+    <string id="str_coop_heroplanner_reset_branch_line" text="{SKILL}: {COST} динаров" />
+    <string id="str_coop_heroplanner_reset_total" text="Итого: {TOTAL} динаров | Остаток: {BALANCE_AFTER} динаров" />
+    <string id="str_coop_heroplanner_reset_insufficient_gold" text="Недостаточно золота (нужно {TOTAL}, есть {GOLD}). Снимите отметки с веток или отмените." />
+    <string id="str_coop_heroplanner_reset_bonus_loss" text="Будут сняты постоянные бонусы перков: {BONUSES}" />
+    <string id="str_coop_heroplanner_reset_dropped_perks" text="После пересчёта бонусов эти перки станут недостижимы и будут сняты с плана: {PERKS}" />
+    <string id="str_coop_heroplanner_reset_partial_failure" text="Сброс прерван. Выполненные ветки: {COMPLETED}. Оплачено: {PAID} динаров." />
+    <string id="str_coop_heroplanner_stale_revision" text="План этого героя был изменён. Перезагрузить новую ревизию?" />
+    <string id="str_coop_heroplanner_access_denied" text="Нет прав на управление планом этого героя." />
+    <string id="str_coop_heroplanner_quote_changed" text="Условия сброса изменились (цены, перки, баланс или ревизия). Проверьте обновлённую смету." />
+    <string id="str_coop_heroplanner_reload" text="Перезагрузить" />
+    <string id="str_coop_heroplanner_reconnecting" text="Обновление плана с сервера..." />
+    <string id="str_coop_heroplanner_hist_empty" text="История автопрокачки пока пуста." />
+    <string id="str_coop_heroplanner_hist_perk" text="Выбран перк: {TARGET} ({REASON})" />
+    <string id="str_coop_heroplanner_hist_attr" text="Характеристика {TARGET}: {BEFORE} -&gt; {AFTER} ({REASON})" />
+    <string id="str_coop_heroplanner_hist_focus" text="Фокус {TARGET}: {BEFORE} -&gt; {AFTER} ({REASON})" />
+    <string id="str_coop_heroplanner_hist_reset" text="Сброс ветки: {TARGET} ({PRICE} динаров, {REASON})" />
+    <string id="str_coop_heroplanner_reason_ordered" text="очередь" />
+    <string id="str_coop_heroplanner_reason_smart_focus" text="минимальный множитель {VALUE}" />
+    <string id="str_coop_heroplanner_reason_smart_attr" text="суммарный прирост +{VALUE}" />
+    <string id="str_coop_heroplanner_reason_planned_perk" text="запланированный перк" />
+    <string id="str_coop_heroplanner_reason_confirmed_reset" text="подтверждённый сброс" />
+    <string id="str_coop_heroplanner_err_unknown_version" text="Неизвестная версия файла: {VALUE}" />
+    <string id="str_coop_heroplanner_err_unknown_id" text="Несуществующий игровой ID: {VALUE}" />
+    <string id="str_coop_heroplanner_err_perk_wrong_skill" text="Перк «{PERK_ID}» относится к навыку «{SKILL_ID}», а не к «{EXPECTED_SKILL_ID}»." />
+    <string id="str_coop_heroplanner_err_both_alternatives" text="Нельзя выбрать обе альтернативы сразу: {PERK_A} и {PERK_B}." />
+    <string id="str_coop_heroplanner_err_exceeds_limit" text="Цель для «{TARGET}» ({VALUE}) превышает предел игры ({MAX})" />
+    <string id="str_coop_heroplanner_err_branch_has_spends" text="Шаблон ветки не может содержать шаги характеристик или фокуса." />
+    <string id="str_coop_heroplanner_err_branch_missing_skill" text="Шаблон ветки должен указывать навык." />
+    <string id="str_coop_heroplanner_err_build_has_skill" text="Полный билд не должен указывать навык ветки." />
+    <string id="str_coop_heroplanner_err_parse_failed" text="Некорректный формат файла: {REASON}" />
+    <string id="str_coop_heroplanner_err_io_failed" text="Ошибка работы с файлом: {REASON}" />
+    <string id="str_coop_heroplanner_err_name_empty" text="Имя шаблона не может быть пустым." />
+    <string id="str_coop_heroplanner_template_saved" text="Шаблон сохранён: {NAME}" />
+    <string id="str_coop_heroplanner_template_exported" text="Шаблон экспортирован: {FILE}" />
+    <string id="str_coop_heroplanner_template_imported" text="Шаблон импортирован: {NAME}" />
+    <string id="str_coop_heroplanner_no_files_found" text="В папке Import не найдено файлов шаблонов." />
+    <string id="str_coop_heroplanner_status_active" text="План активен" />
+    <string id="str_coop_heroplanner_status_none" text="Нет плана" />
+    <string id="str_coop_heroplanner_err_plan_null" text="Данные плана отсутствуют." />
+    <string id="str_coop_heroplanner_err_plan_empty" text="План не может быть пустым. Добавьте хотя бы одну цель по характеристике, фокусу или перку." />
+    <string id="str_coop_heroplanner_err_plan_json_invalid" text="Некорректные JSON-данные плана." />
+    <string id="str_coop_heroplanner_err_invalid_spend_mode" text="Недопустимый режим распределения: {MODE}." />
+    <string id="str_coop_heroplanner_err_unknown_attribute" text="Неизвестный ID характеристики: {ID}." />
+    <string id="str_coop_heroplanner_err_unknown_skill" text="Неизвестный ID навыка: {ID}." />
+    <string id="str_coop_heroplanner_err_unknown_perk" text="Неизвестный ID перка: {ID}." />
+    <string id="str_coop_heroplanner_err_attribute_limit" text="Цель для характеристики «{ID}» ({TARGET}) превышает предел игры ({MAX})." />
+    <string id="str_coop_heroplanner_err_focus_limit" text="Цель фокуса для навыка «{ID}» ({TARGET}) превышает предел игры ({MAX})." />
+    <string id="str_coop_heroplanner_err_branch_skill_missing" text="Шаблон ветки должен указывать корректный навык." />
+    <string id="str_coop_heroplanner_err_build_has_skill_id" text="Полный билд не должен указывать навык ветки." />
+    <string id="str_coop_heroplanner_err_plan_has_unknown_ids" text="Сохранённый план содержит неизвестные ID и приостановлен до исправления." />
+    <string id="str_coop_heroplanner_err_plan_corrupted" text="Сохранённые данные плана повреждены и приостановлены до замены." />
+    <string id="str_coop_heroplanner_err_access_denied" text="Нет прав на управление планом этого героя." />
+    <string id="str_coop_heroplanner_err_stale_revision" text="План этого героя был изменён. Перезагрузите последнюю ревизию." />
+    <string id="str_coop_heroplanner_err_reset_skills_empty" text="Не выбрано ни одной ветки навыков для сброса." />
+    <string id="str_coop_heroplanner_err_reset_no_owned_perks" text="В навыке «{ID}» нет выбранных перков для сброса." />
+    <string id="str_coop_heroplanner_err_quote_expired" text="Смета сброса не найдена или устарела. Запросите новую смету." />
+    <string id="str_coop_heroplanner_err_quote_actor_changed" text="Смета сброса принадлежит другому игроку и не может быть подтверждена." />
+    <string id="str_coop_heroplanner_err_insufficient_gold" text="Недостаточно золота для выполнения сброса перков." />
+    <string id="str_coop_heroplanner_err_reset_execution_failed" text="Не удалось завершить платный сброс перков." />
+    <string id="str_coop_heroplanner_err_exec_perk_failed" text="Не удалось автоматически выбрать запланированный перк." />
+    <string id="str_coop_heroplanner_err_exec_attr_failed" text="Не удалось автоматически вложить запланированное очко характеристики." />
+    <string id="str_coop_heroplanner_err_exec_focus_failed" text="Не удалось автоматически вложить запланированное очко фокуса." />
+    <string id="str_coop_heroplanner_err_template_name_empty" text="Имя шаблона не может быть пустым." />
+    <string id="str_coop_heroplanner_err_template_name_conflict" text="Шаблон с именем «{NAME}» уже существует." />
+    <string id="str_coop_heroplanner_err_template_not_found" text="Шаблон не найден." />
+    <string id="str_coop_heroplanner_err_template_invalid_kind" text="Недопустимый тип шаблона: {KIND}." />
+    <string id="str_coop_heroplanner_err_import_corrupted" text="Импортируемый файл шаблона повреждён или нечитаем." />
+    <string id="str_coop_heroplanner_err_import_version" text="Неподдерживаемая версия файла шаблона: {VERSION}." />
+    <string id="str_coop_heroplanner_err_library_corrupted" text="Файл библиотеки шаблонов повреждён и не может быть загружен." />
+    <string id="str_coop_heroplanner_err_library_version" text="Неподдерживаемая версия библиотеки шаблонов: {VERSION}." />
+    <string id="str_coop_heroplanner_err_io_failure" text="Ошибка операции с файлом." />
+  </strings>
+</base>

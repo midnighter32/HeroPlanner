@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Français" />
+  </tags>
+  <strings>
+    <string id="str_coop_heroplanner_open_plan" text="Plan de développement" />
+    <string id="str_coop_heroplanner_reset_branch" text="Réinitialiser la branche" />
+    <string id="str_coop_heroplanner_unsaved_vanilla_title" text="Modifications non enregistrées" />
+    <string id="str_coop_heroplanner_unsaved_vanilla_body" text="Appliquez ou annulez vos modifications actuelles de l'écran Personnage avant d'ouvrir le Plan de développement." />
+    <string id="str_coop_heroplanner_stale_manual_title" text="Héros mis à jour" />
+    <string id="str_coop_heroplanner_stale_manual_body" text="Les caractéristiques ou les atouts de ce héros ont changé alors que vous aviez des modifications manuelles non enregistrées. Actualisez la vue du héros avant d'appliquer les modifications." />
+    <string id="str_coop_heroplanner_refresh_hero" text="Actualiser" />
+    <string id="str_coop_heroplanner_pending_save" text="Enregistrement du plan..." />
+    <string id="str_coop_heroplanner_coop_blocked" text="HeroPlanner désactivé : intégration Coop v0.1.9 indisponible ({REASON})." />
+    <string id="str_coop_heroplanner_editor_title" text="Plan de développement : {HERO_NAME}" />
+    <string id="str_coop_heroplanner_min_level" text="Niveau min. : {LEVEL}" />
+    <string id="str_coop_heroplanner_min_level_hint" text="Niveau minimal calculé uniquement selon le budget de points, hors points perdus, bonus d'origine et seuils de compétence des atouts. Non garanti pour un héros précis." />
+    <string id="str_coop_heroplanner_attr_counter" text="Attributs : {COUNT}" />
+    <string id="str_coop_heroplanner_focus_counter" text="Concentration : {COUNT}" />
+    <string id="str_coop_heroplanner_perk_counter" text="Atouts : {COUNT}" />
+    <string id="str_coop_heroplanner_templates" text="Modèles" />
+    <string id="str_coop_heroplanner_load_template" text="Charger" />
+    <string id="str_coop_heroplanner_save_template" text="Enregistrer comme modèle" />
+    <string id="str_coop_heroplanner_copy_hero" text="Baser sur le héros" />
+    <string id="str_coop_heroplanner_save_branch" text="Enregistrer la branche" />
+    <string id="str_coop_heroplanner_insert_branch" text="Insérer une branche" />
+    <string id="str_coop_heroplanner_select_all_top" text="Tous en haut" />
+    <string id="str_coop_heroplanner_select_all_bottom" text="Tous en bas" />
+    <string id="str_coop_heroplanner_clear_branch" text="Vider la branche" />
+    <string id="str_coop_heroplanner_history" text="Historique" />
+    <string id="str_coop_heroplanner_remove_plan" text="Retirer le plan" />
+    <string id="str_coop_heroplanner_cancel" text="Annuler" />
+    <string id="str_coop_heroplanner_save" text="Enregistrer" />
+    <string id="str_coop_heroplanner_confirm" text="Confirmer" />
+    <string id="str_coop_heroplanner_close" text="Fermer" />
+    <string id="str_coop_heroplanner_back" text="Retour" />
+    <string id="str_coop_heroplanner_mode_ordered" text="Dans l'ordre" />
+    <string id="str_coop_heroplanner_mode_smart" text="Intelligent" />
+    <string id="str_coop_heroplanner_attr_queue" text="File d'attributs ({COUNT})" />
+    <string id="str_coop_heroplanner_focus_queue" text="File de concentration ({COUNT})" />
+    <string id="str_coop_heroplanner_move_up" text="Monter" />
+    <string id="str_coop_heroplanner_move_down" text="Descendre" />
+    <string id="str_coop_heroplanner_delete" text="Supprimer" />
+    <string id="str_coop_heroplanner_duplicate" text="Dupliquer" />
+    <string id="str_coop_heroplanner_import" text="Importer" />
+    <string id="str_coop_heroplanner_export" text="Exporter" />
+    <string id="str_coop_heroplanner_rename" text="Renommer" />
+    <string id="str_coop_heroplanner_replace" text="Remplacer" />
+    <string id="str_coop_heroplanner_perk_unreachable" text="Requiert la compétence {REQUIRED}. Le plafond estimé est de {CEILING} avec les attributs et la concentration actuellement prévus." />
+    <string id="str_coop_heroplanner_portable_check_title" text="Le modèle dépend des valeurs du héros" />
+    <string id="str_coop_heroplanner_portable_check_body" text="Certains atouts prévus dépendent des statistiques ou niveaux de compétence déjà acquis par ce héros. Inclure la concentration et les attributs réels du héros dans la copie du modèle, ou revenir à l'éditeur ?" />
+    <string id="str_coop_heroplanner_portable_include_hero" text="Baser sur le héros" />
+    <string id="str_coop_heroplanner_discard_title" text="Abandonner les modifications ?" />
+    <string id="str_coop_heroplanner_discard_body" text="Vous avez des modifications de brouillon non enregistrées. Les abandonner ?" />
+    <string id="str_coop_heroplanner_delete_template_title" text="Supprimer le modèle ?" />
+    <string id="str_coop_heroplanner_delete_template_body" text="Supprimer le modèle « {NAME} » ? Les plans déjà assignés aux héros ne seront pas affectés." />
+    <string id="str_coop_heroplanner_name_conflict_title" text="Ce nom existe déjà" />
+    <string id="str_coop_heroplanner_name_conflict_body" text="Un modèle nommé « {NAME} » existe déjà. Le remplacer ou choisir un autre nom ?" />
+    <string id="str_coop_heroplanner_empty_plan_error" text="Impossible d'activer un plan vide. Ajoutez au moins un objectif d'attribut, de concentration ou d'atout." />
+    <string id="str_coop_heroplanner_invalid_plan_error" text="Le plan est invalide : {REASON}" />
+    <string id="str_coop_heroplanner_unknown_ids_warning" text="Le plan enregistré contient des identifiants inconnus ({IDS}). Veuillez corriger le plan avant de continuer." />
+    <string id="str_coop_heroplanner_corrupted_state" text="Les données enregistrées du plan n'ont pas pu être chargées et sont mises en pause jusqu'à leur remplacement." />
+    <string id="str_coop_heroplanner_conflict_title" text="Conflits d'atouts" />
+    <string id="str_coop_heroplanner_conflict_keep" text="Conserver" />
+    <string id="str_coop_heroplanner_conflict_reset" text="Réinitialiser" />
+    <string id="str_coop_heroplanner_reset_confirm_title" text="Confirmer la réinitialisation payante des atouts" />
+    <string id="str_coop_heroplanner_reset_warning" text="La réinitialisation efface toute la branche de compétence. Les atouts non cochés ne seront pas restaurés. Les points de concentration et d'attribut non dépensés ne sont pas remboursés." />
+    <string id="str_coop_heroplanner_reset_branch_line" text="{SKILL} : {COST} deniers" />
+    <string id="str_coop_heroplanner_reset_total" text="Coût total : {TOTAL} deniers | Solde après : {BALANCE_AFTER} deniers" />
+    <string id="str_coop_heroplanner_reset_insufficient_gold" text="Or insuffisant ({TOTAL} requis, {GOLD} disponibles). Décochez des branches ou annulez." />
+    <string id="str_coop_heroplanner_reset_bonus_loss" text="Bonus permanents d'atouts retirés : {BONUSES}" />
+    <string id="str_coop_heroplanner_reset_dropped_perks" text="Après recalcul des bonus, ces atouts prévus deviennent inatteignables et seront retirés du plan : {PERKS}" />
+    <string id="str_coop_heroplanner_reset_partial_failure" text="Réinitialisation interrompue. Branches terminées : {COMPLETED}. Payé : {PAID} deniers." />
+    <string id="str_coop_heroplanner_stale_revision" text="Le plan de ce héros a été mis à jour ailleurs. Recharger la dernière révision ?" />
+    <string id="str_coop_heroplanner_access_denied" text="Vous n'avez pas l'autorisation de gérer le plan de ce héros." />
+    <string id="str_coop_heroplanner_quote_changed" text="Les conditions de réinitialisation ont changé (prix, atouts, solde ou révision). Veuillez vérifier le devis mis à jour." />
+    <string id="str_coop_heroplanner_reload" text="Recharger" />
+    <string id="str_coop_heroplanner_reconnecting" text="Actualisation du plan depuis le serveur..." />
+    <string id="str_coop_heroplanner_hist_empty" text="Aucune action de progression automatique enregistrée pour le moment." />
+    <string id="str_coop_heroplanner_hist_perk" text="Atout sélectionné : {TARGET} ({REASON})" />
+    <string id="str_coop_heroplanner_hist_attr" text="Attribut {TARGET} : {BEFORE} -&gt; {AFTER} ({REASON})" />
+    <string id="str_coop_heroplanner_hist_focus" text="Concentration {TARGET} : {BEFORE} -&gt; {AFTER} ({REASON})" />
+    <string id="str_coop_heroplanner_hist_reset" text="Branche réinitialisée : {TARGET} ({PRICE} deniers, {REASON})" />
+    <string id="str_coop_heroplanner_reason_ordered" text="ordre de la file" />
+    <string id="str_coop_heroplanner_reason_smart_focus" text="facteur d'apprentissage le plus bas {VALUE}" />
+    <string id="str_coop_heroplanner_reason_smart_attr" text="gain total le plus élevé +{VALUE}" />
+    <string id="str_coop_heroplanner_reason_planned_perk" text="atout prévu" />
+    <string id="str_coop_heroplanner_reason_confirmed_reset" text="réinitialisation confirmée" />
+    <string id="str_coop_heroplanner_err_unknown_version" text="Version de fichier non prise en charge : {VALUE}" />
+    <string id="str_coop_heroplanner_err_unknown_id" text="Identifiant de jeu inconnu : {VALUE}" />
+    <string id="str_coop_heroplanner_err_perk_wrong_skill" text="L'atout « {PERK_ID} » appartient à la compétence « {SKILL_ID} », pas à « {EXPECTED_SKILL_ID} »." />
+    <string id="str_coop_heroplanner_err_both_alternatives" text="Impossible de sélectionner les deux atouts alternatifs : {PERK_A} et {PERK_B}." />
+    <string id="str_coop_heroplanner_err_exceeds_limit" text="L'objectif pour « {TARGET} » ({VALUE}) dépasse la limite du jeu ({MAX})" />
+    <string id="str_coop_heroplanner_err_branch_has_spends" text="Un modèle de branche ne peut pas contenir d'étapes d'attribut ou de concentration." />
+    <string id="str_coop_heroplanner_err_branch_missing_skill" text="Un modèle de branche doit spécifier une compétence valide." />
+    <string id="str_coop_heroplanner_err_build_has_skill" text="Un modèle complet ne doit pas spécifier de compétence de branche." />
+    <string id="str_coop_heroplanner_err_parse_failed" text="Format JSON invalide : {REASON}" />
+    <string id="str_coop_heroplanner_err_io_failed" text="Échec de l'opération sur le fichier : {REASON}" />
+    <string id="str_coop_heroplanner_err_name_empty" text="Le nom du modèle ne peut pas être vide." />
+    <string id="str_coop_heroplanner_template_saved" text="Modèle enregistré : {NAME}" />
+    <string id="str_coop_heroplanner_template_exported" text="Modèle exporté : {FILE}" />
+    <string id="str_coop_heroplanner_template_imported" text="Modèle importé : {NAME}" />
+    <string id="str_coop_heroplanner_no_files_found" text="Aucun fichier de modèle trouvé dans le dossier Import." />
+    <string id="str_coop_heroplanner_status_active" text="Plan actif" />
+    <string id="str_coop_heroplanner_status_none" text="Aucun plan" />
+    <string id="str_coop_heroplanner_err_plan_null" text="Les données du plan sont manquantes." />
+    <string id="str_coop_heroplanner_err_plan_empty" text="Le plan ne peut pas être vide. Ajoutez au moins un objectif d'attribut, de concentration ou d'atout." />
+    <string id="str_coop_heroplanner_err_plan_json_invalid" text="Données JSON du plan invalides." />
+    <string id="str_coop_heroplanner_err_invalid_spend_mode" text="Mode de répartition invalide : {MODE}." />
+    <string id="str_coop_heroplanner_err_unknown_attribute" text="Identifiant d'attribut inconnu : {ID}." />
+    <string id="str_coop_heroplanner_err_unknown_skill" text="Identifiant de compétence inconnu : {ID}." />
+    <string id="str_coop_heroplanner_err_unknown_perk" text="Identifiant d'atout inconnu : {ID}." />
+    <string id="str_coop_heroplanner_err_attribute_limit" text="L'objectif pour l'attribut « {ID} » ({TARGET}) dépasse la limite du jeu ({MAX})." />
+    <string id="str_coop_heroplanner_err_focus_limit" text="L'objectif de concentration pour la compétence « {ID} » ({TARGET}) dépasse la limite du jeu ({MAX})." />
+    <string id="str_coop_heroplanner_err_branch_skill_missing" text="Un modèle de branche doit spécifier une compétence valide." />
+    <string id="str_coop_heroplanner_err_build_has_skill_id" text="Un modèle complet ne doit pas spécifier de compétence de branche." />
+    <string id="str_coop_heroplanner_err_plan_has_unknown_ids" text="Le plan enregistré contient des identifiants inconnus et reste en pause jusqu'à sa correction." />
+    <string id="str_coop_heroplanner_err_plan_corrupted" text="Les données enregistrées du plan sont corrompues et mises en pause jusqu'à leur remplacement." />
+    <string id="str_coop_heroplanner_err_access_denied" text="Vous n'avez pas l'autorisation de gérer le plan de ce héros." />
+    <string id="str_coop_heroplanner_err_stale_revision" text="Le plan de ce héros a été mis à jour ailleurs. Rechargez la dernière révision." />
+    <string id="str_coop_heroplanner_err_reset_skills_empty" text="Aucune branche de compétence n'a été sélectionnée pour la réinitialisation." />
+    <string id="str_coop_heroplanner_err_reset_no_owned_perks" text="La compétence « {ID} » n'a aucun atout débloqué à réinitialiser." />
+    <string id="str_coop_heroplanner_err_quote_expired" text="Le devis de réinitialisation est introuvable ou a expiré. Demandez un nouveau devis." />
+    <string id="str_coop_heroplanner_err_quote_actor_changed" text="Le devis de réinitialisation appartient à un autre joueur et ne peut pas être confirmé." />
+    <string id="str_coop_heroplanner_err_insufficient_gold" text="Or insuffisant pour effectuer la réinitialisation des atouts." />
+    <string id="str_coop_heroplanner_err_reset_execution_failed" text="La réinitialisation payante des atouts n'a pas pu être terminée." />
+    <string id="str_coop_heroplanner_err_exec_perk_failed" text="Échec de la sélection automatique d'un atout prévu." />
+    <string id="str_coop_heroplanner_err_exec_attr_failed" text="Échec de l'attribution automatique d'un point d'attribut prévu." />
+    <string id="str_coop_heroplanner_err_exec_focus_failed" text="Échec de l'attribution automatique d'un point de concentration prévu." />
+    <string id="str_coop_heroplanner_err_template_name_empty" text="Le nom du modèle ne peut pas être vide." />
+    <string id="str_coop_heroplanner_err_template_name_conflict" text="Un modèle nommé « {NAME} » existe déjà." />
+    <string id="str_coop_heroplanner_err_template_not_found" text="Modèle introuvable." />
+    <string id="str_coop_heroplanner_err_template_invalid_kind" text="Type de modèle invalide : {KIND}." />
+    <string id="str_coop_heroplanner_err_import_corrupted" text="Le fichier de modèle importé est corrompu ou illisible." />
+    <string id="str_coop_heroplanner_err_import_version" text="Version de fichier de modèle non prise en charge : {VERSION}." />
+    <string id="str_coop_heroplanner_err_library_corrupted" text="Le fichier de la bibliothèque de modèles est corrompu et ne peut pas être chargé." />
+    <string id="str_coop_heroplanner_err_library_version" text="Version de la bibliothèque de modèles non prise en charge : {VERSION}." />
+    <string id="str_coop_heroplanner_err_io_failure" text="Échec de l'opération sur le fichier." />
+  </strings>
+</base>

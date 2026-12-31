@@ -1,0 +1,30 @@
+# Build outputs and staging
+bin/
+obj/
+artifacts/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.idea/
+.vscode/
+
+# NuGet / local tooling
+packages/
+*.nupkg
+*.snupkg
+*.log
+*.tmp
+
+# Local agent/planning workspace files (not part of the public repo)
+.agents/
+START_HERE.md
+HERO_PROGRESSION_PLAN.md
+
+# Local Steam Workshop upload configs & logs (contain local paths / Steam IDs)
+workshop/steam_workshop_uploader.txt
+workshop/WorkshopCreate.xml
+workshop/WorkshopUpdate.xml
+workshop/preview.jpg
+workshop/steam_appid.txt

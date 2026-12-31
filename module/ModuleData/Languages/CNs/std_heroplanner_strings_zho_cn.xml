@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="简体中文" />
+  </tags>
+  <strings>
+    <string id="str_coop_heroplanner_open_plan" text="成长规划" />
+    <string id="str_coop_heroplanner_reset_branch" text="重置分支" />
+    <string id="str_coop_heroplanner_unsaved_vanilla_title" text="未保存的更改" />
+    <string id="str_coop_heroplanner_unsaved_vanilla_body" text="请先应用或取消当前角色界面中的更改，再打开成长规划。" />
+    <string id="str_coop_heroplanner_stale_manual_title" text="英雄已更新" />
+    <string id="str_coop_heroplanner_stale_manual_body" text="在您保留未保存的手动编辑期间，该英雄的属性或特长已发生变化。应用更改前请先刷新英雄视图。" />
+    <string id="str_coop_heroplanner_refresh_hero" text="刷新" />
+    <string id="str_coop_heroplanner_pending_save" text="正在保存规划..." />
+    <string id="str_coop_heroplanner_coop_blocked" text="HeroPlanner 已禁用：Coop v0.1.9 集成不可用（{REASON}）。" />
+    <string id="str_coop_heroplanner_editor_title" text="成长规划：{HERO_NAME}" />
+    <string id="str_coop_heroplanner_min_level" text="最低等级：{LEVEL}" />
+    <string id="str_coop_heroplanner_min_level_hint" text="仅按点数预算估算的最低等级，不含浪费点数、出身加成和特长技能阈值；不保证特定英雄可在此等级达成。" />
+    <string id="str_coop_heroplanner_attr_counter" text="属性：{COUNT}" />
+    <string id="str_coop_heroplanner_focus_counter" text="专精：{COUNT}" />
+    <string id="str_coop_heroplanner_perk_counter" text="专长: {COUNT}" />
+    <string id="str_coop_heroplanner_templates" text="模板" />
+    <string id="str_coop_heroplanner_load_template" text="加载" />
+    <string id="str_coop_heroplanner_save_template" text="另存为模板" />
+    <string id="str_coop_heroplanner_copy_hero" text="基于当前英雄" />
+    <string id="str_coop_heroplanner_save_branch" text="保存分支" />
+    <string id="str_coop_heroplanner_insert_branch" text="插入分支" />
+    <string id="str_coop_heroplanner_select_all_top" text="全选上方" />
+    <string id="str_coop_heroplanner_select_all_bottom" text="全选下方" />
+    <string id="str_coop_heroplanner_clear_branch" text="清空分支" />
+    <string id="str_coop_heroplanner_history" text="历史记录" />
+    <string id="str_coop_heroplanner_remove_plan" text="移除规划" />
+    <string id="str_coop_heroplanner_cancel" text="取消" />
+    <string id="str_coop_heroplanner_save" text="保存" />
+    <string id="str_coop_heroplanner_confirm" text="确认" />
+    <string id="str_coop_heroplanner_close" text="关闭" />
+    <string id="str_coop_heroplanner_back" text="返回" />
+    <string id="str_coop_heroplanner_mode_ordered" text="按顺序" />
+    <string id="str_coop_heroplanner_mode_smart" text="智能" />
+    <string id="str_coop_heroplanner_attr_queue" text="属性队列（{COUNT}）" />
+    <string id="str_coop_heroplanner_focus_queue" text="专精队列（{COUNT}）" />
+    <string id="str_coop_heroplanner_move_up" text="上移" />
+    <string id="str_coop_heroplanner_move_down" text="下移" />
+    <string id="str_coop_heroplanner_delete" text="删除" />
+    <string id="str_coop_heroplanner_duplicate" text="复制" />
+    <string id="str_coop_heroplanner_import" text="导入" />
+    <string id="str_coop_heroplanner_export" text="导出" />
+    <string id="str_coop_heroplanner_rename" text="重命名" />
+    <string id="str_coop_heroplanner_replace" text="替换" />
+    <string id="str_coop_heroplanner_perk_unreachable" text="需要技能达到 {REQUIRED}。按当前规划的属性和专精，预计上限为 {CEILING}。" />
+    <string id="str_coop_heroplanner_portable_check_title" text="模板依赖英雄现有数值" />
+    <string id="str_coop_heroplanner_portable_check_body" text="部分已规划特长依赖该英雄已有的属性或技能等级。是否将英雄当前的实际专精和属性一并写入模板副本，或返回编辑器？" />
+    <string id="str_coop_heroplanner_portable_include_hero" text="基于当前英雄" />
+    <string id="str_coop_heroplanner_discard_title" text="放弃更改？" />
+    <string id="str_coop_heroplanner_discard_body" text="您有未保存的草稿修改。确定要放弃吗？" />
+    <string id="str_coop_heroplanner_delete_template_title" text="删除模板？" />
+    <string id="str_coop_heroplanner_delete_template_body" text="确定要删除模板“{NAME}”吗？已分配给英雄的规划不受影响。" />
+    <string id="str_coop_heroplanner_name_conflict_title" text="名称已存在" />
+    <string id="str_coop_heroplanner_name_conflict_body" text="名为“{NAME}”的模板已存在。要替换它还是选择其他名称？" />
+    <string id="str_coop_heroplanner_empty_plan_error" text="无法启用空规划。请至少添加一项属性、专精或特长目标。" />
+    <string id="str_coop_heroplanner_invalid_plan_error" text="规划无效：{REASON}" />
+    <string id="str_coop_heroplanner_unknown_ids_warning" text="已保存的规划包含未知 ID（{IDS}）。请先修正规划再继续。" />
+    <string id="str_coop_heroplanner_corrupted_state" text="无法加载已保存的规划数据，在被替换前将保持暂停状态。" />
+    <string id="str_coop_heroplanner_conflict_title" text="特长冲突" />
+    <string id="str_coop_heroplanner_conflict_keep" text="保留" />
+    <string id="str_coop_heroplanner_conflict_reset" text="重置" />
+    <string id="str_coop_heroplanner_reset_confirm_title" text="确认付费重置特长" />
+    <string id="str_coop_heroplanner_reset_warning" text="重置会清空整条技能分支。未勾选的特长不会被恢复。未使用的专精点和属性点不会退还。" />
+    <string id="str_coop_heroplanner_reset_branch_line" text="{SKILL}：{COST} 第纳尔" />
+    <string id="str_coop_heroplanner_reset_total" text="总费用：{TOTAL} 第纳尔 | 剩余资金：{BALANCE_AFTER} 第纳尔" />
+    <string id="str_coop_heroplanner_reset_insufficient_gold" text="资金不足（需要 {TOTAL}，当前 {GOLD}）。请取消勾选部分分支或取消操作。" />
+    <string id="str_coop_heroplanner_reset_bonus_loss" text="将被移除的永久特长加成：{BONUSES}" />
+    <string id="str_coop_heroplanner_reset_dropped_perks" text="重新计算加成后，以下已规划特长将变得无法达成并从规划中移除：{PERKS}" />
+    <string id="str_coop_heroplanner_reset_partial_failure" text="重置提前中止。已完成分支：{COMPLETED}。已支付：{PAID} 第纳尔。" />
+    <string id="str_coop_heroplanner_stale_revision" text="该英雄的规划已在别处更新。是否重新加载最新版本？" />
+    <string id="str_coop_heroplanner_access_denied" text="您没有权限管理该英雄的规划。" />
+    <string id="str_coop_heroplanner_quote_changed" text="重置条件已发生变化（价格、特长、余额或版本）。请查看更新后的报价。" />
+    <string id="str_coop_heroplanner_reload" text="重新加载" />
+    <string id="str_coop_heroplanner_reconnecting" text="正在从服务器刷新规划..." />
+    <string id="str_coop_heroplanner_hist_empty" text="暂无自动成长记录。" />
+    <string id="str_coop_heroplanner_hist_perk" text="已选特长：{TARGET}（{REASON}）" />
+    <string id="str_coop_heroplanner_hist_attr" text="属性 {TARGET}：{BEFORE} -&gt; {AFTER}（{REASON}）" />
+    <string id="str_coop_heroplanner_hist_focus" text="专精 {TARGET}：{BEFORE} -&gt; {AFTER}（{REASON}）" />
+    <string id="str_coop_heroplanner_hist_reset" text="分支重置：{TARGET}（{PRICE} 第纳尔，{REASON}）" />
+    <string id="str_coop_heroplanner_reason_ordered" text="队列顺序" />
+    <string id="str_coop_heroplanner_reason_smart_focus" text="最低学习倍率 {VALUE}" />
+    <string id="str_coop_heroplanner_reason_smart_attr" text="最高总增益 +{VALUE}" />
+    <string id="str_coop_heroplanner_reason_planned_perk" text="规划特长" />
+    <string id="str_coop_heroplanner_reason_confirmed_reset" text="已确认重置" />
+    <string id="str_coop_heroplanner_err_unknown_version" text="不支持的文件版本：{VALUE}" />
+    <string id="str_coop_heroplanner_err_unknown_id" text="未知的游戏 ID：{VALUE}" />
+    <string id="str_coop_heroplanner_err_perk_wrong_skill" text="特长“{PERK_ID}”属于技能“{SKILL_ID}”，而非“{EXPECTED_SKILL_ID}”。" />
+    <string id="str_coop_heroplanner_err_both_alternatives" text="不能同时选择两个互斥特长：{PERK_A} 与 {PERK_B}。" />
+    <string id="str_coop_heroplanner_err_exceeds_limit" text="“{TARGET}”的目标值（{VALUE}）超过游戏上限（{MAX}）" />
+    <string id="str_coop_heroplanner_err_branch_has_spends" text="分支模板不能包含属性或专精加点步骤。" />
+    <string id="str_coop_heroplanner_err_branch_missing_skill" text="分支模板必须指定有效的技能。" />
+    <string id="str_coop_heroplanner_err_build_has_skill" text="完整构筑模板不能指定分支技能。" />
+    <string id="str_coop_heroplanner_err_parse_failed" text="无效的 JSON 格式：{REASON}" />
+    <string id="str_coop_heroplanner_err_io_failed" text="文件操作失败：{REASON}" />
+    <string id="str_coop_heroplanner_err_name_empty" text="模板名称不能为空。" />
+    <string id="str_coop_heroplanner_template_saved" text="已保存模板：{NAME}" />
+    <string id="str_coop_heroplanner_template_exported" text="已导出模板：{FILE}" />
+    <string id="str_coop_heroplanner_template_imported" text="已导入模板：{NAME}" />
+    <string id="str_coop_heroplanner_no_files_found" text="在 Import 文件夹中未找到模板文件。" />
+    <string id="str_coop_heroplanner_status_active" text="规划已启用" />
+    <string id="str_coop_heroplanner_status_none" text="无规划" />
+    <string id="str_coop_heroplanner_err_plan_null" text="缺少规划数据。" />
+    <string id="str_coop_heroplanner_err_plan_empty" text="规划不能为空。请至少添加一项属性、专精或特长目标。" />
+    <string id="str_coop_heroplanner_err_plan_json_invalid" text="规划 JSON 数据无效。" />
+    <string id="str_coop_heroplanner_err_invalid_spend_mode" text="无效的加点模式：{MODE}。" />
+    <string id="str_coop_heroplanner_err_unknown_attribute" text="未知的属性 ID：{ID}。" />
+    <string id="str_coop_heroplanner_err_unknown_skill" text="未知的技能 ID：{ID}。" />
+    <string id="str_coop_heroplanner_err_unknown_perk" text="未知的特长 ID：{ID}。" />
+    <string id="str_coop_heroplanner_err_attribute_limit" text="属性“{ID}”的目标值（{TARGET}）超过游戏上限（{MAX}）。" />
+    <string id="str_coop_heroplanner_err_focus_limit" text="技能“{ID}”的专精目标值（{TARGET}）超过游戏上限（{MAX}）。" />
+    <string id="str_coop_heroplanner_err_branch_skill_missing" text="分支模板必须指定有效的技能。" />
+    <string id="str_coop_heroplanner_err_build_has_skill_id" text="完整构筑模板不能指定分支技能。" />
+    <string id="str_coop_heroplanner_err_plan_has_unknown_ids" text="已保存的规划包含未知 ID，修复前已暂停。" />
+    <string id="str_coop_heroplanner_err_plan_corrupted" text="已保存的规划数据已损坏，在被替换前已暂停。" />
+    <string id="str_coop_heroplanner_err_access_denied" text="您没有权限管理该英雄的规划。" />
+    <string id="str_coop_heroplanner_err_stale_revision" text="该英雄的规划已在别处更新。请重新加载最新版本。" />
+    <string id="str_coop_heroplanner_err_reset_skills_empty" text="未选择任何要重置的技能分支。" />
+    <string id="str_coop_heroplanner_err_reset_no_owned_perks" text="技能“{ID}”没有可重置的已解锁特长。" />
+    <string id="str_coop_heroplanner_err_quote_expired" text="重置报价不存在或已过期。请重新请求报价。" />
+    <string id="str_coop_heroplanner_err_quote_actor_changed" text="该重置报价属于其他玩家，无法确认。" />
+    <string id="str_coop_heroplanner_err_insufficient_gold" text="资金不足，无法完成特长重置。" />
+    <string id="str_coop_heroplanner_err_reset_execution_failed" text="无法完成付费特长重置。" />
+    <string id="str_coop_heroplanner_err_exec_perk_failed" text="无法自动应用已规划的特长。" />
+    <string id="str_coop_heroplanner_err_exec_attr_failed" text="无法自动分配已规划的属性点。" />
+    <string id="str_coop_heroplanner_err_exec_focus_failed" text="无法自动分配已规划的专精点。" />
+    <string id="str_coop_heroplanner_err_template_name_empty" text="模板名称不能为空。" />
+    <string id="str_coop_heroplanner_err_template_name_conflict" text="名为“{NAME}”的模板已存在。" />
+    <string id="str_coop_heroplanner_err_template_not_found" text="未找到模板。" />
+    <string id="str_coop_heroplanner_err_template_invalid_kind" text="无效的模板类型：{KIND}。" />
+    <string id="str_coop_heroplanner_err_import_corrupted" text="导入的模板文件已损坏或无法读取。" />
+    <string id="str_coop_heroplanner_err_import_version" text="不支持的模板文件版本：{VERSION}。" />
+    <string id="str_coop_heroplanner_err_library_corrupted" text="模板库文件已损坏，无法加载。" />
+    <string id="str_coop_heroplanner_err_library_version" text="不支持的模板库版本：{VERSION}。" />
+    <string id="str_coop_heroplanner_err_io_failure" text="文件操作失败。" />
+  </strings>
+</base>

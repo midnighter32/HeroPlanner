@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="English" />
+  </tags>
+  <strings>
+    <string id="str_coop_heroplanner_open_plan" text="Development Plan" />
+    <string id="str_coop_heroplanner_reset_branch" text="Reset Branch" />
+    <string id="str_coop_heroplanner_unsaved_vanilla_title" text="Unsaved Changes" />
+    <string id="str_coop_heroplanner_unsaved_vanilla_body" text="Apply or cancel your current Character screen changes before opening the Development Plan." />
+    <string id="str_coop_heroplanner_stale_manual_title" text="Hero Updated" />
+    <string id="str_coop_heroplanner_stale_manual_body" text="This hero's stats or perks changed while you had unsaved manual edits. Refresh the hero view before applying changes." />
+    <string id="str_coop_heroplanner_refresh_hero" text="Refresh" />
+    <string id="str_coop_heroplanner_pending_save" text="Saving plan..." />
+    <string id="str_coop_heroplanner_coop_blocked" text="HeroPlanner disabled: Coop v0.1.9 integration unavailable ({REASON})." />
+    <string id="str_coop_heroplanner_editor_title" text="Development Plan: {HERO_NAME}" />
+    <string id="str_coop_heroplanner_min_level" text="Min. level: {LEVEL}" />
+    <string id="str_coop_heroplanner_min_level_hint" text="Minimum level by point budget only, excluding wasted points, origin bonuses, and perk skill thresholds. Not guaranteed for a specific hero." />
+    <string id="str_coop_heroplanner_attr_counter" text="Attributes: {COUNT}" />
+    <string id="str_coop_heroplanner_focus_counter" text="Focus: {COUNT}" />
+    <string id="str_coop_heroplanner_perk_counter" text="Perks: {COUNT}" />
+    <string id="str_coop_heroplanner_templates" text="Templates" />
+    <string id="str_coop_heroplanner_load_template" text="Load" />
+    <string id="str_coop_heroplanner_save_template" text="Save as Template" />
+    <string id="str_coop_heroplanner_copy_hero" text="Base on Hero" />
+    <string id="str_coop_heroplanner_save_branch" text="Save Branch" />
+    <string id="str_coop_heroplanner_insert_branch" text="Insert Branch" />
+    <string id="str_coop_heroplanner_select_all_top" text="All Top" />
+    <string id="str_coop_heroplanner_select_all_bottom" text="All Bottom" />
+    <string id="str_coop_heroplanner_clear_branch" text="Clear Branch" />
+    <string id="str_coop_heroplanner_history" text="History" />
+    <string id="str_coop_heroplanner_remove_plan" text="Remove Plan" />
+    <string id="str_coop_heroplanner_cancel" text="Cancel" />
+    <string id="str_coop_heroplanner_save" text="Save" />
+    <string id="str_coop_heroplanner_confirm" text="Confirm" />
+    <string id="str_coop_heroplanner_close" text="Close" />
+    <string id="str_coop_heroplanner_back" text="Back" />
+    <string id="str_coop_heroplanner_mode_ordered" text="Ordered" />
+    <string id="str_coop_heroplanner_mode_smart" text="Smart" />
+    <string id="str_coop_heroplanner_attr_queue" text="Attribute Queue ({COUNT})" />
+    <string id="str_coop_heroplanner_focus_queue" text="Focus Queue ({COUNT})" />
+    <string id="str_coop_heroplanner_move_up" text="Up" />
+    <string id="str_coop_heroplanner_move_down" text="Down" />
+    <string id="str_coop_heroplanner_delete" text="Delete" />
+    <string id="str_coop_heroplanner_duplicate" text="Duplicate" />
+    <string id="str_coop_heroplanner_import" text="Import" />
+    <string id="str_coop_heroplanner_export" text="Export" />
+    <string id="str_coop_heroplanner_rename" text="Rename" />
+    <string id="str_coop_heroplanner_replace" text="Replace" />
+    <string id="str_coop_heroplanner_perk_unreachable" text="Requires skill {REQUIRED}. Projected ceiling is {CEILING} with current planned attribute and focus." />
+    <string id="str_coop_heroplanner_portable_check_title" text="Template Depends on Hero Stats" />
+    <string id="str_coop_heroplanner_portable_check_body" text="Some planned perks rely on this hero's existing stats or skill levels. Include the hero's actual focus and attributes in the template copy, or return to the editor?" />
+    <string id="str_coop_heroplanner_portable_include_hero" text="Base on Hero" />
+    <string id="str_coop_heroplanner_discard_title" text="Discard Changes?" />
+    <string id="str_coop_heroplanner_discard_body" text="You have unsaved draft edits. Discard them?" />
+    <string id="str_coop_heroplanner_delete_template_title" text="Delete Template?" />
+    <string id="str_coop_heroplanner_delete_template_body" text="Delete template '{NAME}'? Assigned hero plans will not be affected." />
+    <string id="str_coop_heroplanner_name_conflict_title" text="Name Already Exists" />
+    <string id="str_coop_heroplanner_name_conflict_body" text="A template named '{NAME}' already exists. Replace it or choose another name?" />
+    <string id="str_coop_heroplanner_empty_plan_error" text="Cannot activate an empty plan. Add at least one attribute, focus, or perk goal." />
+    <string id="str_coop_heroplanner_invalid_plan_error" text="Plan is invalid: {REASON}" />
+    <string id="str_coop_heroplanner_unknown_ids_warning" text="Saved plan contains unknown IDs ({IDS}). Please fix the plan before continuing." />
+    <string id="str_coop_heroplanner_corrupted_state" text="Saved plan data could not be loaded and is paused until replaced." />
+    <string id="str_coop_heroplanner_conflict_title" text="Perk Conflicts" />
+    <string id="str_coop_heroplanner_conflict_keep" text="Keep" />
+    <string id="str_coop_heroplanner_conflict_reset" text="Reset" />
+    <string id="str_coop_heroplanner_reset_confirm_title" text="Confirm Paid Perk Reset" />
+    <string id="str_coop_heroplanner_reset_warning" text="Resetting clears the entire skill branch. Unmarked perks will not be restored. Unspent focus/attribute points are not refunded." />
+    <string id="str_coop_heroplanner_reset_branch_line" text="{SKILL}: {COST} denars" />
+    <string id="str_coop_heroplanner_reset_total" text="Total cost: {TOTAL} denars | Balance after: {BALANCE_AFTER} denars" />
+    <string id="str_coop_heroplanner_reset_insufficient_gold" text="Insufficient gold (need {TOTAL}, have {GOLD}). Uncheck branches or cancel." />
+    <string id="str_coop_heroplanner_reset_bonus_loss" text="Permanent perk bonuses removed: {BONUSES}" />
+    <string id="str_coop_heroplanner_reset_dropped_perks" text="After recalculating bonuses, these planned perks become unreachable and will be removed from the plan: {PERKS}" />
+    <string id="str_coop_heroplanner_reset_partial_failure" text="Reset stopped early. Completed branches: {COMPLETED}. Paid: {PAID} denars." />
+    <string id="str_coop_heroplanner_stale_revision" text="This hero's plan was updated elsewhere. Reload the latest revision?" />
+    <string id="str_coop_heroplanner_access_denied" text="You do not have permission to manage this hero's plan." />
+    <string id="str_coop_heroplanner_quote_changed" text="Reset conditions changed (prices, perks, balance, or revision). Please review the updated quote." />
+    <string id="str_coop_heroplanner_reload" text="Reload" />
+    <string id="str_coop_heroplanner_reconnecting" text="Refreshing plan from server..." />
+    <string id="str_coop_heroplanner_hist_empty" text="No automatic progression actions recorded yet." />
+    <string id="str_coop_heroplanner_hist_perk" text="Perk selected: {TARGET} ({REASON})" />
+    <string id="str_coop_heroplanner_hist_attr" text="Attribute {TARGET}: {BEFORE} -&gt; {AFTER} ({REASON})" />
+    <string id="str_coop_heroplanner_hist_focus" text="Focus {TARGET}: {BEFORE} -&gt; {AFTER} ({REASON})" />
+    <string id="str_coop_heroplanner_hist_reset" text="Branch reset: {TARGET} ({PRICE} denars, {REASON})" />
+    <string id="str_coop_heroplanner_reason_ordered" text="queue order" />
+    <string id="str_coop_heroplanner_reason_smart_focus" text="lowest learning factor {VALUE}" />
+    <string id="str_coop_heroplanner_reason_smart_attr" text="highest total gain +{VALUE}" />
+    <string id="str_coop_heroplanner_reason_planned_perk" text="planned perk" />
+    <string id="str_coop_heroplanner_reason_confirmed_reset" text="confirmed reset" />
+    <string id="str_coop_heroplanner_err_unknown_version" text="Unsupported file version: {VALUE}" />
+    <string id="str_coop_heroplanner_err_unknown_id" text="Unknown game ID: {VALUE}" />
+    <string id="str_coop_heroplanner_err_perk_wrong_skill" text="Perk '{PERK_ID}' belongs to skill '{SKILL_ID}', not '{EXPECTED_SKILL_ID}'." />
+    <string id="str_coop_heroplanner_err_both_alternatives" text="Cannot select both alternative perks: {PERK_A} and {PERK_B}." />
+    <string id="str_coop_heroplanner_err_exceeds_limit" text="Target for '{TARGET}' ({VALUE}) exceeds game limit ({MAX})" />
+    <string id="str_coop_heroplanner_err_branch_has_spends" text="A branch template cannot contain attribute or focus steps." />
+    <string id="str_coop_heroplanner_err_branch_missing_skill" text="A branch template must specify a valid skill." />
+    <string id="str_coop_heroplanner_err_build_has_skill" text="A full build template must not specify a branch skill." />
+    <string id="str_coop_heroplanner_err_parse_failed" text="Invalid JSON format: {REASON}" />
+    <string id="str_coop_heroplanner_err_io_failed" text="File operation failed: {REASON}" />
+    <string id="str_coop_heroplanner_err_name_empty" text="Template name cannot be empty." />
+    <string id="str_coop_heroplanner_template_saved" text="Template saved: {NAME}" />
+    <string id="str_coop_heroplanner_template_exported" text="Template exported: {FILE}" />
+    <string id="str_coop_heroplanner_template_imported" text="Template imported: {NAME}" />
+    <string id="str_coop_heroplanner_no_files_found" text="No template files found in Import folder." />
+    <string id="str_coop_heroplanner_status_active" text="Plan active" />
+    <string id="str_coop_heroplanner_status_none" text="No plan" />
+    <string id="str_coop_heroplanner_err_plan_null" text="Plan data is missing." />
+    <string id="str_coop_heroplanner_err_plan_empty" text="Plan cannot be empty. Add at least one attribute, focus, or perk goal." />
+    <string id="str_coop_heroplanner_err_plan_json_invalid" text="Invalid plan JSON data." />
+    <string id="str_coop_heroplanner_err_invalid_spend_mode" text="Invalid spend mode: {MODE}." />
+    <string id="str_coop_heroplanner_err_unknown_attribute" text="Unknown attribute ID: {ID}." />
+    <string id="str_coop_heroplanner_err_unknown_skill" text="Unknown skill ID: {ID}." />
+    <string id="str_coop_heroplanner_err_unknown_perk" text="Unknown perk ID: {ID}." />
+    <string id="str_coop_heroplanner_err_attribute_limit" text="Target for attribute '{ID}' ({TARGET}) exceeds the game limit ({MAX})." />
+    <string id="str_coop_heroplanner_err_focus_limit" text="Target focus for skill '{ID}' ({TARGET}) exceeds the game limit ({MAX})." />
+    <string id="str_coop_heroplanner_err_branch_skill_missing" text="A branch template must specify a valid skill." />
+    <string id="str_coop_heroplanner_err_build_has_skill_id" text="A full build template must not specify a branch skill." />
+    <string id="str_coop_heroplanner_err_plan_has_unknown_ids" text="Saved plan contains unknown IDs and is paused until fixed." />
+    <string id="str_coop_heroplanner_err_plan_corrupted" text="Saved plan data is corrupted and paused until replaced." />
+    <string id="str_coop_heroplanner_err_access_denied" text="You do not have permission to manage this hero's plan." />
+    <string id="str_coop_heroplanner_err_stale_revision" text="This hero's plan was updated elsewhere. Reload the latest revision." />
+    <string id="str_coop_heroplanner_err_reset_skills_empty" text="No skill branches were selected to reset." />
+    <string id="str_coop_heroplanner_err_reset_no_owned_perks" text="Skill '{ID}' has no unlocked perks to reset." />
+    <string id="str_coop_heroplanner_err_quote_expired" text="Reset quote was not found or has expired. Request a new quote." />
+    <string id="str_coop_heroplanner_err_quote_actor_changed" text="Reset quote belongs to a different player and cannot be confirmed." />
+    <string id="str_coop_heroplanner_err_insufficient_gold" text="Insufficient gold to complete the perk reset." />
+    <string id="str_coop_heroplanner_err_reset_execution_failed" text="Paid perk reset could not be completed." />
+    <string id="str_coop_heroplanner_err_exec_perk_failed" text="Failed to apply a planned perk automatically." />
+    <string id="str_coop_heroplanner_err_exec_attr_failed" text="Failed to spend a planned attribute point automatically." />
+    <string id="str_coop_heroplanner_err_exec_focus_failed" text="Failed to spend a planned focus point automatically." />
+    <string id="str_coop_heroplanner_err_template_name_empty" text="Template name cannot be empty." />
+    <string id="str_coop_heroplanner_err_template_name_conflict" text="A template named '{NAME}' already exists." />
+    <string id="str_coop_heroplanner_err_template_not_found" text="Template was not found." />
+    <string id="str_coop_heroplanner_err_template_invalid_kind" text="Invalid template type: {KIND}." />
+    <string id="str_coop_heroplanner_err_import_corrupted" text="Imported template file is corrupted or unreadable." />
+    <string id="str_coop_heroplanner_err_import_version" text="Unsupported template file version: {VERSION}." />
+    <string id="str_coop_heroplanner_err_library_corrupted" text="Template library file is corrupted and cannot be loaded." />
+    <string id="str_coop_heroplanner_err_library_version" text="Unsupported template library version: {VERSION}." />
+    <string id="str_coop_heroplanner_err_io_failure" text="File operation failed." />
+  </strings>
+</base>

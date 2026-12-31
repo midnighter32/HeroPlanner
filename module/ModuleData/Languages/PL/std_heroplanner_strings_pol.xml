@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Polski" />
+  </tags>
+  <strings>
+    <string id="str_coop_heroplanner_open_plan" text="Plan rozwoju" />
+    <string id="str_coop_heroplanner_reset_branch" text="Resetuj gałąź" />
+    <string id="str_coop_heroplanner_unsaved_vanilla_title" text="Niezapisane zmiany" />
+    <string id="str_coop_heroplanner_unsaved_vanilla_body" text="Zatwierdź lub anuluj bieżące zmiany na ekranie Postaci przed otwarciem Planu rozwoju." />
+    <string id="str_coop_heroplanner_stale_manual_title" text="Bohater zaktualizowany" />
+    <string id="str_coop_heroplanner_stale_manual_body" text="Statystyki lub talenty tego bohatera zmieniły się, gdy miałeś niezapisane ręczne poprawki. Odśwież widok bohatera przed zastosowaniem zmian." />
+    <string id="str_coop_heroplanner_refresh_hero" text="Odśwież" />
+    <string id="str_coop_heroplanner_pending_save" text="Zapisywanie planu..." />
+    <string id="str_coop_heroplanner_coop_blocked" text="HeroPlanner wyłączony: integracja z Coop v0.1.9 niedostępna ({REASON})." />
+    <string id="str_coop_heroplanner_editor_title" text="Plan rozwoju: {HERO_NAME}" />
+    <string id="str_coop_heroplanner_min_level" text="Min. poziom: {LEVEL}" />
+    <string id="str_coop_heroplanner_min_level_hint" text="Minimalny poziom wyliczony wyłącznie z budżetu punktów, bez zmarnowanych punktów, premii pochodzenia i progów umiejętności dla talentów. Nie jest gwarantowany dla konkretnego bohatera." />
+    <string id="str_coop_heroplanner_attr_counter" text="Atrybuty: {COUNT}" />
+    <string id="str_coop_heroplanner_focus_counter" text="Skupienie: {COUNT}" />
+    <string id="str_coop_heroplanner_perk_counter" text="Atuty: {COUNT}" />
+    <string id="str_coop_heroplanner_templates" text="Szablony" />
+    <string id="str_coop_heroplanner_load_template" text="Wczytaj" />
+    <string id="str_coop_heroplanner_save_template" text="Zapisz jako szablon" />
+    <string id="str_coop_heroplanner_copy_hero" text="Oprzyj na bohaterze" />
+    <string id="str_coop_heroplanner_save_branch" text="Zapisz gałąź" />
+    <string id="str_coop_heroplanner_insert_branch" text="Wstaw gałąź" />
+    <string id="str_coop_heroplanner_select_all_top" text="Wszystkie górne" />
+    <string id="str_coop_heroplanner_select_all_bottom" text="Wszystkie dolne" />
+    <string id="str_coop_heroplanner_clear_branch" text="Wyczyść gałąź" />
+    <string id="str_coop_heroplanner_history" text="Historia" />
+    <string id="str_coop_heroplanner_remove_plan" text="Usuń plan" />
+    <string id="str_coop_heroplanner_cancel" text="Anuluj" />
+    <string id="str_coop_heroplanner_save" text="Zapisz" />
+    <string id="str_coop_heroplanner_confirm" text="Potwierdź" />
+    <string id="str_coop_heroplanner_close" text="Zamknij" />
+    <string id="str_coop_heroplanner_back" text="Wstecz" />
+    <string id="str_coop_heroplanner_mode_ordered" text="Po kolei" />
+    <string id="str_coop_heroplanner_mode_smart" text="Inteligentnie" />
+    <string id="str_coop_heroplanner_attr_queue" text="Kolejka atrybutów ({COUNT})" />
+    <string id="str_coop_heroplanner_focus_queue" text="Kolejka skupienia ({COUNT})" />
+    <string id="str_coop_heroplanner_move_up" text="W górę" />
+    <string id="str_coop_heroplanner_move_down" text="W dół" />
+    <string id="str_coop_heroplanner_delete" text="Usuń" />
+    <string id="str_coop_heroplanner_duplicate" text="Powiel" />
+    <string id="str_coop_heroplanner_import" text="Importuj" />
+    <string id="str_coop_heroplanner_export" text="Eksportuj" />
+    <string id="str_coop_heroplanner_rename" text="Zmień nazwę" />
+    <string id="str_coop_heroplanner_replace" text="Zastąp" />
+    <string id="str_coop_heroplanner_perk_unreachable" text="Wymaga umiejętności {REQUIRED}. Prognozowany pułap wynosi {CEILING} przy obecnych celach atrybutów i skupienia." />
+    <string id="str_coop_heroplanner_portable_check_title" text="Szablon zależy od statystyk bohatera" />
+    <string id="str_coop_heroplanner_portable_check_body" text="Niektóre zaplanowane talenty opierają się na istniejących statystykach lub poziomach umiejętności tego bohatera. Dołączyć faktyczne skupienie i atrybuty bohatera do kopii szablonu czy wrócić do edytora?" />
+    <string id="str_coop_heroplanner_portable_include_hero" text="Oprzyj na bohaterze" />
+    <string id="str_coop_heroplanner_discard_title" text="Odrzucić zmiany?" />
+    <string id="str_coop_heroplanner_discard_body" text="Masz niezapisane poprawki szkicu. Odrzucić je?" />
+    <string id="str_coop_heroplanner_delete_template_title" text="Usunąć szablon?" />
+    <string id="str_coop_heroplanner_delete_template_body" text="Usunąć szablon „{NAME}”? Przypisane już plany bohaterów nie zostaną zmienione." />
+    <string id="str_coop_heroplanner_name_conflict_title" text="Nazwa już istnieje" />
+    <string id="str_coop_heroplanner_name_conflict_body" text="Szablon o nazwie „{NAME}” już istnieje. Zastąpić go czy wybrać inną nazwę?" />
+    <string id="str_coop_heroplanner_empty_plan_error" text="Nie można aktywować pustego planu. Dodaj co najmniej jeden cel atrybutu, skupienia lub talentu." />
+    <string id="str_coop_heroplanner_invalid_plan_error" text="Plan jest nieprawidłowy: {REASON}" />
+    <string id="str_coop_heroplanner_unknown_ids_warning" text="Zapisany plan zawiera nieznane identyfikatory ({IDS}). Popraw plan przed kontynuowaniem." />
+    <string id="str_coop_heroplanner_corrupted_state" text="Nie udało się wczytać zapisanych danych planu; pozostaje wstrzymany do czasu zastąpienia." />
+    <string id="str_coop_heroplanner_conflict_title" text="Konflikty talentów" />
+    <string id="str_coop_heroplanner_conflict_keep" text="Zachowaj" />
+    <string id="str_coop_heroplanner_conflict_reset" text="Resetuj" />
+    <string id="str_coop_heroplanner_reset_confirm_title" text="Potwierdź płatny reset talentów" />
+    <string id="str_coop_heroplanner_reset_warning" text="Reset czyści całą gałąź umiejętności. Niezaznaczone talenty nie zostaną przywrócone. Niewydane punkty skupienia i atrybutów nie są zwracane." />
+    <string id="str_coop_heroplanner_reset_branch_line" text="{SKILL}: {COST} denarów" />
+    <string id="str_coop_heroplanner_reset_total" text="Koszt całkowity: {TOTAL} denarów | Saldo po: {BALANCE_AFTER} denarów" />
+    <string id="str_coop_heroplanner_reset_insufficient_gold" text="Za mało złota (wymagane {TOTAL}, dostępne {GOLD}). Odznacz gałęzie lub anuluj." />
+    <string id="str_coop_heroplanner_reset_bonus_loss" text="Usunięte stałe premie talentów: {BONUSES}" />
+    <string id="str_coop_heroplanner_reset_dropped_perks" text="Po przeliczeniu premii te zaplanowane talenty staną się nieosiągalne i zostaną usunięte z planu: {PERKS}" />
+    <string id="str_coop_heroplanner_reset_partial_failure" text="Reset przerwany przedwcześnie. Ukończone gałęzie: {COMPLETED}. Zapłacono: {PAID} denarów." />
+    <string id="str_coop_heroplanner_stale_revision" text="Plan tego bohatera został zaktualizowany w innym miejscu. Wczytać najnowszą wersję?" />
+    <string id="str_coop_heroplanner_access_denied" text="Nie masz uprawnień do zarządzania planem tego bohatera." />
+    <string id="str_coop_heroplanner_quote_changed" text="Warunki resetu uległy zmianie (ceny, talenty, saldo lub wersja). Sprawdź zaktualizowaną wycenę." />
+    <string id="str_coop_heroplanner_reload" text="Przeładuj" />
+    <string id="str_coop_heroplanner_reconnecting" text="Odświeżanie planu z serwera..." />
+    <string id="str_coop_heroplanner_hist_empty" text="Nie zarejestrowano jeszcze żadnych automatycznych działań rozwoju." />
+    <string id="str_coop_heroplanner_hist_perk" text="Wybrano talent: {TARGET} ({REASON})" />
+    <string id="str_coop_heroplanner_hist_attr" text="Atrybut {TARGET}: {BEFORE} -&gt; {AFTER} ({REASON})" />
+    <string id="str_coop_heroplanner_hist_focus" text="Skupienie {TARGET}: {BEFORE} -&gt; {AFTER} ({REASON})" />
+    <string id="str_coop_heroplanner_hist_reset" text="Reset gałęzi: {TARGET} ({PRICE} denarów, {REASON})" />
+    <string id="str_coop_heroplanner_reason_ordered" text="kolejność kolejki" />
+    <string id="str_coop_heroplanner_reason_smart_focus" text="najniższy mnożnik nauki {VALUE}" />
+    <string id="str_coop_heroplanner_reason_smart_attr" text="najwyższy łączny zysk +{VALUE}" />
+    <string id="str_coop_heroplanner_reason_planned_perk" text="zaplanowany talent" />
+    <string id="str_coop_heroplanner_reason_confirmed_reset" text="potwierdzony reset" />
+    <string id="str_coop_heroplanner_err_unknown_version" text="Nieobsługiwana wersja pliku: {VALUE}" />
+    <string id="str_coop_heroplanner_err_unknown_id" text="Nieznany identyfikator gry: {VALUE}" />
+    <string id="str_coop_heroplanner_err_perk_wrong_skill" text="Talent „{PERK_ID}” należy do umiejętności „{SKILL_ID}”, a nie do „{EXPECTED_SKILL_ID}”." />
+    <string id="str_coop_heroplanner_err_both_alternatives" text="Nie można wybrać obu alternatywnych talentów jednocześnie: {PERK_A} i {PERK_B}." />
+    <string id="str_coop_heroplanner_err_exceeds_limit" text="Cel dla „{TARGET}” ({VALUE}) przekracza limit gry ({MAX})" />
+    <string id="str_coop_heroplanner_err_branch_has_spends" text="Szablon gałęzi nie może zawierać kroków atrybutów ani skupienia." />
+    <string id="str_coop_heroplanner_err_branch_missing_skill" text="Szablon gałęzi musi określać prawidłową umiejętność." />
+    <string id="str_coop_heroplanner_err_build_has_skill" text="Szablon pełnego buildu nie może określać umiejętności gałęzi." />
+    <string id="str_coop_heroplanner_err_parse_failed" text="Nieprawidłowy format JSON: {REASON}" />
+    <string id="str_coop_heroplanner_err_io_failed" text="Operacja na pliku nie powiodła się: {REASON}" />
+    <string id="str_coop_heroplanner_err_name_empty" text="Nazwa szablonu nie może być pusta." />
+    <string id="str_coop_heroplanner_template_saved" text="Zapisano szablon: {NAME}" />
+    <string id="str_coop_heroplanner_template_exported" text="Wyeksportowano szablon: {FILE}" />
+    <string id="str_coop_heroplanner_template_imported" text="Zaimportowano szablon: {NAME}" />
+    <string id="str_coop_heroplanner_no_files_found" text="Nie znaleziono plików szablonów w folderze Import." />
+    <string id="str_coop_heroplanner_status_active" text="Plan aktywny" />
+    <string id="str_coop_heroplanner_status_none" text="Brak planu" />
+    <string id="str_coop_heroplanner_err_plan_null" text="Brak danych planu." />
+    <string id="str_coop_heroplanner_err_plan_empty" text="Plan nie może być pusty. Dodaj co najmniej jeden cel atrybutu, skupienia lub talentu." />
+    <string id="str_coop_heroplanner_err_plan_json_invalid" text="Nieprawidłowe dane JSON planu." />
+    <string id="str_coop_heroplanner_err_invalid_spend_mode" text="Nieprawidłowy tryb rozdzielania: {MODE}." />
+    <string id="str_coop_heroplanner_err_unknown_attribute" text="Nieznany identyfikator atrybutu: {ID}." />
+    <string id="str_coop_heroplanner_err_unknown_skill" text="Nieznany identyfikator umiejętności: {ID}." />
+    <string id="str_coop_heroplanner_err_unknown_perk" text="Nieznany identyfikator talentu: {ID}." />
+    <string id="str_coop_heroplanner_err_attribute_limit" text="Cel dla atrybutu „{ID}” ({TARGET}) przekracza limit gry ({MAX})." />
+    <string id="str_coop_heroplanner_err_focus_limit" text="Cel skupienia dla umiejętności „{ID}” ({TARGET}) przekracza limit gry ({MAX})." />
+    <string id="str_coop_heroplanner_err_branch_skill_missing" text="Szablon gałęzi musi określać prawidłową umiejętność." />
+    <string id="str_coop_heroplanner_err_build_has_skill_id" text="Szablon pełnego buildu nie może określać umiejętności gałęzi." />
+    <string id="str_coop_heroplanner_err_plan_has_unknown_ids" text="Zapisany plan zawiera nieznane identyfikatory i pozostaje wstrzymany do czasu naprawy." />
+    <string id="str_coop_heroplanner_err_plan_corrupted" text="Zapisane dane planu są uszkodzone i wstrzymane do czasu zastąpienia." />
+    <string id="str_coop_heroplanner_err_access_denied" text="Nie masz uprawnień do zarządzania planem tego bohatera." />
+    <string id="str_coop_heroplanner_err_stale_revision" text="Plan tego bohatera został zaktualizowany w innym miejscu. Wczytaj najnowszą wersję." />
+    <string id="str_coop_heroplanner_err_reset_skills_empty" text="Nie wybrano żadnych gałęzi umiejętności do zresetowania." />
+    <string id="str_coop_heroplanner_err_reset_no_owned_perks" text="Umiejętność „{ID}” nie ma odblokowanych talentów do zresetowania." />
+    <string id="str_coop_heroplanner_err_quote_expired" text="Wycena resetu nie została znaleziona lub wygasła. Poproś o nową wycenę." />
+    <string id="str_coop_heroplanner_err_quote_actor_changed" text="Wycena resetu należy do innego gracza i nie można jej potwierdzić." />
+    <string id="str_coop_heroplanner_err_insufficient_gold" text="Za mało złota, aby ukończyć reset talentów." />
+    <string id="str_coop_heroplanner_err_reset_execution_failed" text="Nie udało się ukończyć płatnego resetu talentów." />
+    <string id="str_coop_heroplanner_err_exec_perk_failed" text="Nie udało się automatycznie wybrać zaplanowanego talentu." />
+    <string id="str_coop_heroplanner_err_exec_attr_failed" text="Nie udało się automatycznie przydzielić zaplanowanego punktu atrybutu." />
+    <string id="str_coop_heroplanner_err_exec_focus_failed" text="Nie udało się automatycznie przydzielić zaplanowanego punktu skupienia." />
+    <string id="str_coop_heroplanner_err_template_name_empty" text="Nazwa szablonu nie może być pusta." />
+    <string id="str_coop_heroplanner_err_template_name_conflict" text="Szablon o nazwie „{NAME}” już istnieje." />
+    <string id="str_coop_heroplanner_err_template_not_found" text="Nie znaleziono szablonu." />
+    <string id="str_coop_heroplanner_err_template_invalid_kind" text="Nieprawidłowy typ szablonu: {KIND}." />
+    <string id="str_coop_heroplanner_err_import_corrupted" text="Importowany plik szablonu jest uszkodzony lub nieczytelny." />
+    <string id="str_coop_heroplanner_err_import_version" text="Nieobsługiwana wersja pliku szablonu: {VERSION}." />
+    <string id="str_coop_heroplanner_err_library_corrupted" text="Plik biblioteki szablonów jest uszkodzony i nie można go wczytać." />
+    <string id="str_coop_heroplanner_err_library_version" text="Nieobsługiwana wersja biblioteki szablonów: {VERSION}." />
+    <string id="str_coop_heroplanner_err_io_failure" text="Operacja na pliku nie powiodła się." />
+  </strings>
+</base>

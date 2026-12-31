@@ -1,0 +1,74 @@
+[h1]HeroPlanner — Automatic Hero Progression & Build Planner[/h1]
+
+Tired of constantly reopening the Character screen to remember each companion's build and manually clicking attributes, focus points, and perks? [b]HeroPlanner[/b] lets you plan any clan hero's full progression inside a native Bannerlord UI — and then automatically allocates points and unlocks your chosen perks as the hero levels up.
+
+[img]https://images.steamusercontent.com/ugc/10070001882344307814/D9DE6B3D0A19C5AFFCC70E9EA65380F372E3E8CC/[/img]
+
+[hr][/hr]
+
+[h2]Key Features[/h2]
+
+[list]
+[*] [b]Native Bannerlord UI Integration[/b] — the editor mirrors Bannerlord's Character Developer screen 1:1, while the normal Character screen displays planned perks, focus pips, attribute deltas ([i]+N[/i]), and the projected blue skill zone directly inside vanilla widgets with zero floating clutter.
+[*] [b]Automatic Progression Without Fighting the Game[/b] — as soon as a hero gains levels, unspent points, or reaches a perk threshold, HeroPlanner automatically unlocks your marked perks and spends points up to your targets. Unmarked perks are never picked automatically.
+[*] [b]Two Independent Spend Modes: Ordered & Smart[/b]
+  [list]
+  [*] [i]Ordered[/i] — strict custom queue with up/down reordering and step removal.
+  [*] [i]Smart (Focus)[/i] — automatically boosts the planned skill currently suffering the lowest learning factor.
+  [*] [i]Smart (Attributes)[/i] — picks the planned attribute giving the highest total learning-rate gain across all planned skills.
+  [/list]
+[*] [b]Exact Skill Ceiling & Max-Level Bonuses[/b] — calculates real skill ceilings using the active campaign's [i]CharacterDevelopmentModel[/i] (full support for balance mods and [b]War Sails / NavalDLC[/b]), previews skill bonuses at the planned maximum reachable level, and locks unreachable perks with clear reasons.
+[*] [b]Personal Build & Branch Template Library[/b] — save full hero builds or individual skill perk branches, duplicate, rename, apply to new companions, and export/import portable JSON files to share with friends.
+[*] [b]Safe Paid Perk Reset for Conflicts[/b] — if a hero already owns an opposite perk, HeroPlanner never spends gold silently. Your intended perk stays recorded in the plan, and you can optionally reset conflicting branches from anywhere for the standard arena reset cost with a full quote, remaining gold preview, and permanent-bonus loss warning.
+[*] [b]Progression History Log[/b] — keeps the last 30 automatic actions per hero (timestamp, change, and exact reason).
+[*] [b]13 Languages Included[/b] — English, Russian, German, French, Spanish, Italian, Polish, Brazilian Portuguese, Turkish, Japanese, Korean, Simplified Chinese, and Traditional Chinese.
+[/list]
+
+[img]https://images.steamusercontent.com/ugc/15960517410296928152/418D8DDD8D3C55F76D8AF1534279278C02D6C2F4/[/img]
+
+[hr][/hr]
+
+[h2]How to Use[/h2]
+
+[olist]
+[*] Open the Character screen ([b]C[/b]) and select any hero in your clan.
+[*] Click [b]Development Plan[/b] next to the hero nameplate.
+[*] Set target attributes, focus points, and click desired perks along each skill bar (quick helpers included: [i]All Top[/i], [i]All Bottom[/i], [i]Base on Hero[/i]).
+[*] Adjust spend order and choose [i]Ordered[/i] or [i]Smart[/i] independently for attributes and focus in the right-hand queue panel.
+[*] Click [b]Save[/b] — the plan stays attached to that hero inside your campaign save.
+[/olist]
+
+[img]https://images.steamusercontent.com/ugc/16244809435799278149/E75106A08A44B30175986ABA30190291AE139912/[/img]
+
+[img]https://images.steamusercontent.com/ugc/18075935422841375440/57327DDAB7D25F15968DE016BBB88A1CF2010CA3/[/img]
+
+[img]https://images.steamusercontent.com/ugc/10069468960226187429/A9907BCB1E6E53A743BA2798AE882D99A35A15E9/[/img]
+
+[hr][/hr]
+
+[h2]Compatibility & Load Order[/h2]
+
+[list]
+[*] [b]Game Version:[/b] Mount & Blade II: Bannerlord [b]v1.5.7[/b] (supports both base 18-skill campaigns and [b]War Sails / NavalDLC[/b] 21-skill campaigns).
+[*] [b]Dependencies:[/b] No external mods required (Harmony 2.4.2 is bundled). If you also use standalone [b]Harmony[/b], place [b]HeroPlanner[/b] after Harmony and after official modules ([i]Native, SandBoxCore, Sandbox[/i]).
+[*] [b]Save Compatibility:[/b] Safe to add mid-campaign. Removing the mod leaves all already-acquired stats, focus, and perks intact.
+[*] [b]Templates Folder:[/b] [code]Documents\Mount and Blade II Bannerlord\Configs\HeroPlanner[/code] ([i]Import[/i] and [i]Export[/i] subfolders for sharing).
+[*] [b]Bannerlord Coop Support:[/b] Includes a dedicated sync bridge for [b]Coop v0.1.9[/b] (server-authoritative execution; load HeroPlanner after Coop).
+[/list]
+
+[img]https://images.steamusercontent.com/ugc/12110707386622552714/BBC85A41BCB042ED41F298BB1DCDB6FEE147A5B1/[/img]
+
+[img]https://images.steamusercontent.com/ugc/15840492325479043902/8D345D9E319D6907AE7525AA7940AA8219933E08/[/img]
+
+[hr][/hr]
+
+[h2]FAQ[/h2]
+
+[b]Does this block manual leveling?[/b]
+No. You can spend points or pick perks manually at any time — the plan never locks vanilla controls and simply continues handling remaining goals.
+
+[b]What do the three colors on the skill bar mean?[/b]
+Yellow is your hero's current skill level; green is the full-speed learning zone before the learning-limit penalty begins; blue shows the additional reachable range up to the projected ceiling under your active plan.
+
+[b]How do I share builds with friends?[/b]
+Click [i]Export[/i] in the Templates window and share the JSON file from [code]Configs\HeroPlanner\Export[/code]. Place received files in [code]Configs\HeroPlanner\Import[/code] and import them from the [i]Import[/i] tab.

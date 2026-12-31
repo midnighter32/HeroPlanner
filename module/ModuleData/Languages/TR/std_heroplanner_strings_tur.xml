@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Türkçe" />
+  </tags>
+  <strings>
+    <string id="str_coop_heroplanner_open_plan" text="Gelişim Planı" />
+    <string id="str_coop_heroplanner_reset_branch" text="Dalı Sıfırla" />
+    <string id="str_coop_heroplanner_unsaved_vanilla_title" text="Kaydedilmemiş Değişiklikler" />
+    <string id="str_coop_heroplanner_unsaved_vanilla_body" text="Gelişim Planını açmadan önce Karakter ekranındaki mevcut değişikliklerinizi uygulayın veya iptal edin." />
+    <string id="str_coop_heroplanner_stale_manual_title" text="Kahraman Güncellendi" />
+    <string id="str_coop_heroplanner_stale_manual_body" text="Kaydedilmemiş manuel düzenlemeleriniz varken bu kahramanın değerleri veya getirileri değişti. Değişiklikleri uygulamadan önce kahraman görünümünü yenileyin." />
+    <string id="str_coop_heroplanner_refresh_hero" text="Yenile" />
+    <string id="str_coop_heroplanner_pending_save" text="Plan kaydediliyor..." />
+    <string id="str_coop_heroplanner_coop_blocked" text="HeroPlanner devre dışı: Coop v0.1.9 entegrasyonu kullanılamıyor ({REASON})." />
+    <string id="str_coop_heroplanner_editor_title" text="Gelişim Planı: {HERO_NAME}" />
+    <string id="str_coop_heroplanner_min_level" text="En düşük seviye: {LEVEL}" />
+    <string id="str_coop_heroplanner_min_level_hint" text="Yalnızca puan bütçesine göre en düşük seviye; boşa harcanan puanlar, köken bonusları ve getiri beceri eşikleri hariçtir. Belirli bir kahraman için garanti edilmez." />
+    <string id="str_coop_heroplanner_attr_counter" text="Nitelikler: {COUNT}" />
+    <string id="str_coop_heroplanner_focus_counter" text="Odak: {COUNT}" />
+    <string id="str_coop_heroplanner_perk_counter" text="Avantajlar: {COUNT}" />
+    <string id="str_coop_heroplanner_templates" text="Şablonlar" />
+    <string id="str_coop_heroplanner_load_template" text="Yükle" />
+    <string id="str_coop_heroplanner_save_template" text="Şablon Olarak Kaydet" />
+    <string id="str_coop_heroplanner_copy_hero" text="Kahramanı Temel Al" />
+    <string id="str_coop_heroplanner_save_branch" text="Dalı Kaydet" />
+    <string id="str_coop_heroplanner_insert_branch" text="Dal Ekle" />
+    <string id="str_coop_heroplanner_select_all_top" text="Tümü Üst" />
+    <string id="str_coop_heroplanner_select_all_bottom" text="Tümü Alt" />
+    <string id="str_coop_heroplanner_clear_branch" text="Dalı Temizle" />
+    <string id="str_coop_heroplanner_history" text="Geçmiş" />
+    <string id="str_coop_heroplanner_remove_plan" text="Planı Kaldır" />
+    <string id="str_coop_heroplanner_cancel" text="İptal" />
+    <string id="str_coop_heroplanner_save" text="Kaydet" />
+    <string id="str_coop_heroplanner_confirm" text="Onayla" />
+    <string id="str_coop_heroplanner_close" text="Kapat" />
+    <string id="str_coop_heroplanner_back" text="Geri" />
+    <string id="str_coop_heroplanner_mode_ordered" text="Sıralı" />
+    <string id="str_coop_heroplanner_mode_smart" text="Akıllı" />
+    <string id="str_coop_heroplanner_attr_queue" text="Nitelik Sırası ({COUNT})" />
+    <string id="str_coop_heroplanner_focus_queue" text="Odak Sırası ({COUNT})" />
+    <string id="str_coop_heroplanner_move_up" text="Yukarı" />
+    <string id="str_coop_heroplanner_move_down" text="Aşağı" />
+    <string id="str_coop_heroplanner_delete" text="Sil" />
+    <string id="str_coop_heroplanner_duplicate" text="Çoğalt" />
+    <string id="str_coop_heroplanner_import" text="İçe Aktar" />
+    <string id="str_coop_heroplanner_export" text="Dışa Aktar" />
+    <string id="str_coop_heroplanner_rename" text="Yeniden Adlandır" />
+    <string id="str_coop_heroplanner_replace" text="Değiştir" />
+    <string id="str_coop_heroplanner_perk_unreachable" text="{REQUIRED} beceri gerektirir. Mevcut planlanan nitelik ve odak ile öngörülen tavan {CEILING}." />
+    <string id="str_coop_heroplanner_portable_check_title" text="Şablon Kahraman Değerlerine Bağlı" />
+    <string id="str_coop_heroplanner_portable_check_body" text="Planlanan bazı getiriler bu kahramanın mevcut değerlerine veya beceri seviyelerine dayanıyor. Kahramanın gerçek odak ve nitelikleri şablon kopyasına dahil edilsin mi, yoksa düzenleyiciye mi dönülsün?" />
+    <string id="str_coop_heroplanner_portable_include_hero" text="Kahramanı Temel Al" />
+    <string id="str_coop_heroplanner_discard_title" text="Değişiklikler İptal Edilsin mi?" />
+    <string id="str_coop_heroplanner_discard_body" text="Kaydedilmemiş taslak düzenlemeleriniz var. Bunları göz ardı etmek istiyor musunuz?" />
+    <string id="str_coop_heroplanner_delete_template_title" text="Şablon Silinsin mi?" />
+    <string id="str_coop_heroplanner_delete_template_body" text="'{NAME}' şablonu silinsin mi? Kahramanlara atanmış mevcut planlar etkilenmez." />
+    <string id="str_coop_heroplanner_name_conflict_title" text="Ad Zaten Kullanılıyor" />
+    <string id="str_coop_heroplanner_name_conflict_body" text="'{NAME}' adlı bir şablon zaten var. Üzerine yazılsın mı yoksa başka bir ad mı seçmek istersiniz?" />
+    <string id="str_coop_heroplanner_empty_plan_error" text="Boş bir plan etkinleştirilemez. En az bir nitelik, odak veya getiri hedefi ekleyin." />
+    <string id="str_coop_heroplanner_invalid_plan_error" text="Plan geçersiz: {REASON}" />
+    <string id="str_coop_heroplanner_unknown_ids_warning" text="Kaydedilmiş plan bilinmeyen kimlikler içeriyor ({IDS}). Devam etmeden önce lütfen planı düzeltin." />
+    <string id="str_coop_heroplanner_corrupted_state" text="Kaydedilmiş plan verileri yüklenemedi ve değiştirilene kadar duraklatıldı." />
+    <string id="str_coop_heroplanner_conflict_title" text="Getiri Çakışmaları" />
+    <string id="str_coop_heroplanner_conflict_keep" text="Koru" />
+    <string id="str_coop_heroplanner_conflict_reset" text="Sıfırla" />
+    <string id="str_coop_heroplanner_reset_confirm_title" text="Ücretli Getiri Sıfırlamasını Onayla" />
+    <string id="str_coop_heroplanner_reset_warning" text="Sıfırlama tüm beceri dalını temizler. İşaretlenmemiş getiriler geri yüklenmez. Harcanmamış odak ve nitelik puanları iade edilmez." />
+    <string id="str_coop_heroplanner_reset_branch_line" text="{SKILL}: {COST} dinar" />
+    <string id="str_coop_heroplanner_reset_total" text="Toplam maliyet: {TOTAL} dinar | Kalan bakiye: {BALANCE_AFTER} dinar" />
+    <string id="str_coop_heroplanner_reset_insufficient_gold" text="Yetersiz altın ({TOTAL} gerekli, {GOLD} mevcut). Dalların işaretini kaldırın veya iptal edin." />
+    <string id="str_coop_heroplanner_reset_bonus_loss" text="Kaldırılan kalıcı getiri bonusları: {BONUSES}" />
+    <string id="str_coop_heroplanner_reset_dropped_perks" text="Bonuslar yeniden hesaplandıktan sonra bu planlanan getiriler ulaşılamaz hale gelir ve plandan kaldırılır: {PERKS}" />
+    <string id="str_coop_heroplanner_reset_partial_failure" text="Sıfırlama erken durduruldu. Tamamlanan dallar: {COMPLETED}. Ödenen: {PAID} dinar." />
+    <string id="str_coop_heroplanner_stale_revision" text="Bu kahramanın planı başka bir yerde güncellendi. En son sürüm yeniden yüklensin mi?" />
+    <string id="str_coop_heroplanner_access_denied" text="Bu kahramanın planını yönetme izniniz yok." />
+    <string id="str_coop_heroplanner_quote_changed" text="Sıfırlama koşulları değişti (fiyatlar, getiriler, bakiye veya sürüm). Lütfen güncellenmiş teklifi inceleyin." />
+    <string id="str_coop_heroplanner_reload" text="Yeniden Yükle" />
+    <string id="str_coop_heroplanner_reconnecting" text="Plan sunucudan yenileniyor..." />
+    <string id="str_coop_heroplanner_hist_empty" text="Henüz otomatik gelişim eylemi kaydedilmedi." />
+    <string id="str_coop_heroplanner_hist_perk" text="Getiri seçildi: {TARGET} ({REASON})" />
+    <string id="str_coop_heroplanner_hist_attr" text="Nitelik {TARGET}: {BEFORE} -&gt; {AFTER} ({REASON})" />
+    <string id="str_coop_heroplanner_hist_focus" text="Odak {TARGET}: {BEFORE} -&gt; {AFTER} ({REASON})" />
+    <string id="str_coop_heroplanner_hist_reset" text="Dal sıfırlandı: {TARGET} ({PRICE} dinar, {REASON})" />
+    <string id="str_coop_heroplanner_reason_ordered" text="sıra düzeni" />
+    <string id="str_coop_heroplanner_reason_smart_focus" text="en düşük öğrenme çarpanı {VALUE}" />
+    <string id="str_coop_heroplanner_reason_smart_attr" text="en yüksek toplam kazanç +{VALUE}" />
+    <string id="str_coop_heroplanner_reason_planned_perk" text="planlanan getiri" />
+    <string id="str_coop_heroplanner_reason_confirmed_reset" text="onaylı sıfırlama" />
+    <string id="str_coop_heroplanner_err_unknown_version" text="Desteklenmeyen dosya sürümü: {VALUE}" />
+    <string id="str_coop_heroplanner_err_unknown_id" text="Bilinmeyen oyun kimliği: {VALUE}" />
+    <string id="str_coop_heroplanner_err_perk_wrong_skill" text="'{PERK_ID}' getirisi '{EXPECTED_SKILL_ID}' yerine '{SKILL_ID}' becerisine ait." />
+    <string id="str_coop_heroplanner_err_both_alternatives" text="Her iki alternatif getiri aynı anda seçilemez: {PERK_A} ve {PERK_B}." />
+    <string id="str_coop_heroplanner_err_exceeds_limit" text="'{TARGET}' hedefi ({VALUE}) oyun sınırını ({MAX}) aşıyor" />
+    <string id="str_coop_heroplanner_err_branch_has_spends" text="Bir dal şablonu nitelik veya odak adımları içeremez." />
+    <string id="str_coop_heroplanner_err_branch_missing_skill" text="Bir dal şablonu geçerli bir beceri belirtmelidir." />
+    <string id="str_coop_heroplanner_err_build_has_skill" text="Tam bir yapı şablonu bir dal becerisi belirtmemelidir." />
+    <string id="str_coop_heroplanner_err_parse_failed" text="Geçersiz JSON biçimi: {REASON}" />
+    <string id="str_coop_heroplanner_err_io_failed" text="Dosya işlemi başarısız: {REASON}" />
+    <string id="str_coop_heroplanner_err_name_empty" text="Şablon adı boş olamaz." />
+    <string id="str_coop_heroplanner_template_saved" text="Şablon kaydedildi: {NAME}" />
+    <string id="str_coop_heroplanner_template_exported" text="Şablon dışa aktarıldı: {FILE}" />
+    <string id="str_coop_heroplanner_template_imported" text="Şablon içe aktarıldı: {NAME}" />
+    <string id="str_coop_heroplanner_no_files_found" text="Import klasöründe şablon dosyası bulunamadı." />
+    <string id="str_coop_heroplanner_status_active" text="Plan etkin" />
+    <string id="str_coop_heroplanner_status_none" text="Plan yok" />
+    <string id="str_coop_heroplanner_err_plan_null" text="Plan verisi eksik." />
+    <string id="str_coop_heroplanner_err_plan_empty" text="Plan boş olamaz. En az bir nitelik, odak veya getiri hedefi ekleyin." />
+    <string id="str_coop_heroplanner_err_plan_json_invalid" text="Geçersiz plan JSON verisi." />
+    <string id="str_coop_heroplanner_err_invalid_spend_mode" text="Geçersiz harcama modu: {MODE}." />
+    <string id="str_coop_heroplanner_err_unknown_attribute" text="Bilinmeyen nitelik kimliği: {ID}." />
+    <string id="str_coop_heroplanner_err_unknown_skill" text="Bilinmeyen beceri kimliği: {ID}." />
+    <string id="str_coop_heroplanner_err_unknown_perk" text="Bilinmeyen getiri kimliği: {ID}." />
+    <string id="str_coop_heroplanner_err_attribute_limit" text="'{ID}' niteliği için hedef ({TARGET}) oyun sınırını ({MAX}) aşıyor." />
+    <string id="str_coop_heroplanner_err_focus_limit" text="'{ID}' becerisi için odak hedefi ({TARGET}) oyun sınırını ({MAX}) aşıyor." />
+    <string id="str_coop_heroplanner_err_branch_skill_missing" text="Bir dal şablonu geçerli bir beceri belirtmelidir." />
+    <string id="str_coop_heroplanner_err_build_has_skill_id" text="Tam bir yapı şablonu bir dal becerisi belirtmemelidir." />
+    <string id="str_coop_heroplanner_err_plan_has_unknown_ids" text="Kaydedilmiş plan bilinmeyen kimlikler içeriyor ve düzeltilene kadar duraklatıldı." />
+    <string id="str_coop_heroplanner_err_plan_corrupted" text="Kaydedilmiş plan verileri bozuk ve değiştirilene kadar duraklatıldı." />
+    <string id="str_coop_heroplanner_err_access_denied" text="Bu kahramanın planını yönetme izniniz yok." />
+    <string id="str_coop_heroplanner_err_stale_revision" text="Bu kahramanın planı başka bir yerde güncellendi. En son sürümü yeniden yükleyin." />
+    <string id="str_coop_heroplanner_err_reset_skills_empty" text="Sıfırlamak için hiçbir beceri dalı seçilmedi." />
+    <string id="str_coop_heroplanner_err_reset_no_owned_perks" text="'{ID}' becerisinde sıfırlanacak açılmış getiri yok." />
+    <string id="str_coop_heroplanner_err_quote_expired" text="Sıfırlama teklifi bulunamadı veya süresi doldu. Yeni bir teklif isteyin." />
+    <string id="str_coop_heroplanner_err_quote_actor_changed" text="Sıfırlama teklifi başka bir oyuncuya ait olduğundan onaylanamaz." />
+    <string id="str_coop_heroplanner_err_insufficient_gold" text="Getiri sıfırlamasını tamamlamak için yeterli altın yok." />
+    <string id="str_coop_heroplanner_err_reset_execution_failed" text="Ücretli getiri sıfırlaması tamamlanamadı." />
+    <string id="str_coop_heroplanner_err_exec_perk_failed" text="Planlanan bir getiri otomatik olarak uygulanamadı." />
+    <string id="str_coop_heroplanner_err_exec_attr_failed" text="Planlanan bir nitelik puanı otomatik olarak harcanamadı." />
+    <string id="str_coop_heroplanner_err_exec_focus_failed" text="Planlanan bir odak puanı otomatik olarak harcanamadı." />
+    <string id="str_coop_heroplanner_err_template_name_empty" text="Şablon adı boş olamaz." />
+    <string id="str_coop_heroplanner_err_template_name_conflict" text="'{NAME}' adlı bir şablon zaten var." />
+    <string id="str_coop_heroplanner_err_template_not_found" text="Şablon bulunamadı." />
+    <string id="str_coop_heroplanner_err_template_invalid_kind" text="Geçersiz şablon türü: {KIND}." />
+    <string id="str_coop_heroplanner_err_import_corrupted" text="İçe aktarılan şablon dosyası bozuk veya okunamıyor." />
+    <string id="str_coop_heroplanner_err_import_version" text="Desteklenmeyen şablon dosya sürümü: {VERSION}." />
+    <string id="str_coop_heroplanner_err_library_corrupted" text="Şablon kitaplığı dosyası bozuk olduğundan yüklenemiyor." />
+    <string id="str_coop_heroplanner_err_library_version" text="Desteklenmeyen şablon kitaplığı sürümü: {VERSION}." />
+    <string id="str_coop_heroplanner_err_io_failure" text="Dosya işlemi başarısız oldu." />
+  </strings>
+</base>

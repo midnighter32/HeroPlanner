@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="HeroPlanner" />
+  <Id value="HeroPlanner" />
+  <Version value="v1.0.0" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <DependedModules>
+    <DependedModule Id="Native" DependentVersion="v1.5.7" />
+    <DependedModule Id="SandBoxCore" DependentVersion="v1.5.7" />
+    <DependedModule Id="Sandbox" DependentVersion="v1.5.7" />
+  </DependedModules>
+  <SubModules>
+    <SubModule>
+      <Name value="HeroPlanner" />
+      <DLLName value="HeroPlanner.dll" />
+      <SubModuleClassType value="HeroPlanner.SubModule" />
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+  </SubModules>
+  <Xmls>
+    <XmlNode>
+      <XmlName id="GameText" path="heroplanner_strings" />
+    </XmlNode>
+  </Xmls>
+</Module>

@@ -1,0 +1,47 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Stage">
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)' == ''">Release</Configuration>
+    <ArtifactsRoot>$(MSBuildProjectDirectory)\artifacts\Modules\HeroPlanner</ArtifactsRoot>
+    <ClientBinDir>$(ArtifactsRoot)\bin\Win64_Shipping_Client</ClientBinDir>
+    <ServerBinDir>$(ArtifactsRoot)\bin\Win64_Shipping_Server</ServerBinDir>
+  </PropertyGroup>
+
+  <Target Name="BuildProjects">
+    <MSBuild Projects="HeroPlanner.sln"
+             Targets="Build"
+             Properties="Configuration=$(Configuration)" />
+  </Target>
+
+  <Target Name="Stage" DependsOnTargets="BuildProjects">
+    <RemoveDir Directories="$(ArtifactsRoot)" Condition="Exists('$(ArtifactsRoot)')" />
+    <MakeDir Directories="$(ArtifactsRoot);$(ClientBinDir);$(ServerBinDir)" />
+
+    <ItemGroup>
+      <ModuleFiles Include="$(MSBuildProjectDirectory)\module\**\*" />
+      <OwnClientDlls Include="$(MSBuildProjectDirectory)\src\HeroPlanner.Core\bin\$(Configuration)\netstandard2.0\HeroPlanner.Core.dll" />
+      <OwnClientDlls Include="$(MSBuildProjectDirectory)\src\HeroPlanner\bin\$(Configuration)\net472\HeroPlanner.dll" />
+      <OwnClientDlls Include="$(MSBuildProjectDirectory)\src\HeroPlanner.UI\bin\$(Configuration)\net472\HeroPlanner.UI.dll" />
+      <OwnClientDlls Include="$(MSBuildProjectDirectory)\src\HeroPlanner.Coop\bin\$(Configuration)\net472\HeroPlanner.Coop.dll" />
+      <OwnClientDlls Include="$(MSBuildProjectDirectory)\src\HeroPlanner\bin\$(Configuration)\net472\0Harmony.dll" />
+
+      <OwnServerDlls Include="$(MSBuildProjectDirectory)\src\HeroPlanner.Core\bin\$(Configuration)\netstandard2.0\HeroPlanner.Core.dll" />
+      <OwnServerDlls Include="$(MSBuildProjectDirectory)\src\HeroPlanner\bin\$(Configuration)\net472\HeroPlanner.dll" />
+      <OwnServerDlls Include="$(MSBuildProjectDirectory)\src\HeroPlanner.Coop\bin\$(Configuration)\net472\HeroPlanner.Coop.dll" />
+      <OwnServerDlls Include="$(MSBuildProjectDirectory)\src\HeroPlanner\bin\$(Configuration)\net472\0Harmony.dll" />
+    </ItemGroup>
+
+    <Copy SourceFiles="@(ModuleFiles)"
+          DestinationFiles="@(ModuleFiles->'$(ArtifactsRoot)\%(RecursiveDir)%(Filename)%(Extension)')"
+          SkipUnchangedFiles="false" />
+
+    <Copy SourceFiles="@(OwnClientDlls)"
+          DestinationFolder="$(ClientBinDir)"
+          SkipUnchangedFiles="false" />
+
+    <Copy SourceFiles="@(OwnServerDlls)"
+          DestinationFolder="$(ServerBinDir)"
+          SkipUnchangedFiles="false" />
+
+    <Message Importance="High" Text="Staged HeroPlanner ($(Configuration)) to $(ArtifactsRoot)" />
+  </Target>
+</Project>

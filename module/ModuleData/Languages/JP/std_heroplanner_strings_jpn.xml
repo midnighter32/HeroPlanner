@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="日本語" />
+  </tags>
+  <strings>
+    <string id="str_coop_heroplanner_open_plan" text="育成プラン" />
+    <string id="str_coop_heroplanner_reset_branch" text="ブランチをリセット" />
+    <string id="str_coop_heroplanner_unsaved_vanilla_title" text="未保存の変更" />
+    <string id="str_coop_heroplanner_unsaved_vanilla_body" text="育成プランを開く前に、キャラクター画面での現在の変更を適用またはキャンセルしてください。" />
+    <string id="str_coop_heroplanner_stale_manual_title" text="ヒーローが更新されました" />
+    <string id="str_coop_heroplanner_stale_manual_body" text="未保存の手動編集がある間に、このヒーローの能力値またはパークが変更されました。変更を適用する前にヒーロー画面を更新してください。" />
+    <string id="str_coop_heroplanner_refresh_hero" text="更新" />
+    <string id="str_coop_heroplanner_pending_save" text="プランを保存中..." />
+    <string id="str_coop_heroplanner_coop_blocked" text="HeroPlanner 無効: Coop v0.1.9 連携を利用できません（{REASON}）。" />
+    <string id="str_coop_heroplanner_editor_title" text="育成プラン: {HERO_NAME}" />
+    <string id="str_coop_heroplanner_min_level" text="最低レベル: {LEVEL}" />
+    <string id="str_coop_heroplanner_min_level_hint" text="ポイント収支のみから算出した最低レベルであり、余剰ポイント・出自ボーナス・パークのスキル条件は除外しています。特定のヒーローでの到達を保証するものではありません。" />
+    <string id="str_coop_heroplanner_attr_counter" text="能力値: {COUNT}" />
+    <string id="str_coop_heroplanner_focus_counter" text="フォーカス: {COUNT}" />
+    <string id="str_coop_heroplanner_perk_counter" text="パーク: {COUNT}" />
+    <string id="str_coop_heroplanner_templates" text="テンプレート" />
+    <string id="str_coop_heroplanner_load_template" text="読み込み" />
+    <string id="str_coop_heroplanner_save_template" text="テンプレートとして保存" />
+    <string id="str_coop_heroplanner_copy_hero" text="ヒーローを基準にする" />
+    <string id="str_coop_heroplanner_save_branch" text="ブランチを保存" />
+    <string id="str_coop_heroplanner_insert_branch" text="ブランチを挿入" />
+    <string id="str_coop_heroplanner_select_all_top" text="上段を全選択" />
+    <string id="str_coop_heroplanner_select_all_bottom" text="下段を全選択" />
+    <string id="str_coop_heroplanner_clear_branch" text="ブランチをクリア" />
+    <string id="str_coop_heroplanner_history" text="履歴" />
+    <string id="str_coop_heroplanner_remove_plan" text="プランを削除" />
+    <string id="str_coop_heroplanner_cancel" text="キャンセル" />
+    <string id="str_coop_heroplanner_save" text="保存" />
+    <string id="str_coop_heroplanner_confirm" text="確定" />
+    <string id="str_coop_heroplanner_close" text="閉じる" />
+    <string id="str_coop_heroplanner_back" text="戻る" />
+    <string id="str_coop_heroplanner_mode_ordered" text="順番通り" />
+    <string id="str_coop_heroplanner_mode_smart" text="スマート" />
+    <string id="str_coop_heroplanner_attr_queue" text="能力値キュー（{COUNT}）" />
+    <string id="str_coop_heroplanner_focus_queue" text="フォーカスキュー（{COUNT}）" />
+    <string id="str_coop_heroplanner_move_up" text="上へ" />
+    <string id="str_coop_heroplanner_move_down" text="下へ" />
+    <string id="str_coop_heroplanner_delete" text="削除" />
+    <string id="str_coop_heroplanner_duplicate" text="複製" />
+    <string id="str_coop_heroplanner_import" text="インポート" />
+    <string id="str_coop_heroplanner_export" text="エクスポート" />
+    <string id="str_coop_heroplanner_rename" text="名前変更" />
+    <string id="str_coop_heroplanner_replace" text="上書き" />
+    <string id="str_coop_heroplanner_perk_unreachable" text="必要スキル値: {REQUIRED}。現在予定されている能力値とフォーカスでの予測上限は {CEILING} です。" />
+    <string id="str_coop_heroplanner_portable_check_title" text="テンプレートがヒーローの現在値に依存しています" />
+    <string id="str_coop_heroplanner_portable_check_body" text="予定されている一部のパークは、このヒーローの既存の能力値またはスキルレベルに依存しています。テンプレートのコピーにヒーローの実際のフォーカスと能力値を含めますか、それともエディターに戻りますか？" />
+    <string id="str_coop_heroplanner_portable_include_hero" text="ヒーローを基準にする" />
+    <string id="str_coop_heroplanner_discard_title" text="変更を破棄しますか？" />
+    <string id="str_coop_heroplanner_discard_body" text="未保存の下書き編集があります。破棄してもよろしいですか？" />
+    <string id="str_coop_heroplanner_delete_template_title" text="テンプレートを削除しますか？" />
+    <string id="str_coop_heroplanner_delete_template_body" text="テンプレート「{NAME}」を削除しますか？すでにヒーローへ割り当て済みのプランには影響しません。" />
+    <string id="str_coop_heroplanner_name_conflict_title" text="同名のテンプレートが存在します" />
+    <string id="str_coop_heroplanner_name_conflict_body" text="「{NAME}」という名前のテンプレートはすでに存在します。上書きしますか、それとも別の名前を選びますか？" />
+    <string id="str_coop_heroplanner_empty_plan_error" text="空のプランは有効化できません。能力値、フォーカス、またはパークの目標を少なくとも1つ追加してください。" />
+    <string id="str_coop_heroplanner_invalid_plan_error" text="無効なプランです: {REASON}" />
+    <string id="str_coop_heroplanner_unknown_ids_warning" text="保存されたプランに不明なID（{IDS}）が含まれています。続行する前にプランを修正してください。" />
+    <string id="str_coop_heroplanner_corrupted_state" text="保存されたプランデータを読み込めなかったため、置き換えられるまで一時停止されています。" />
+    <string id="str_coop_heroplanner_conflict_title" text="パークの競合" />
+    <string id="str_coop_heroplanner_conflict_keep" text="維持" />
+    <string id="str_coop_heroplanner_conflict_reset" text="リセット" />
+    <string id="str_coop_heroplanner_reset_confirm_title" text="有料パークリセットの確認" />
+    <string id="str_coop_heroplanner_reset_warning" text="リセットするとスキルブランチ全体が初期化されます。未選択のパークは復元されません。未使用のフォーカスおよび能力値ポイントは返還されません。" />
+    <string id="str_coop_heroplanner_reset_branch_line" text="{SKILL}: {COST} デナール" />
+    <string id="str_coop_heroplanner_reset_total" text="合計費用: {TOTAL} デナール | 残高: {BALANCE_AFTER} デナール" />
+    <string id="str_coop_heroplanner_reset_insufficient_gold" text="所持金が不足しています（必要: {TOTAL}、所持: {GOLD}）。ブランチの選択を外すかキャンセルしてください。" />
+    <string id="str_coop_heroplanner_reset_bonus_loss" text="失われる永続パークボーナス: {BONUSES}" />
+    <string id="str_coop_heroplanner_reset_dropped_perks" text="ボーナス再計算後、以下の予定パークは到達不能となるためプランから除外されます: {PERKS}" />
+    <string id="str_coop_heroplanner_reset_partial_failure" text="リセットが途中で中断されました。完了したブランチ: {COMPLETED}。支払額: {PAID} デナール。" />
+    <string id="str_coop_heroplanner_stale_revision" text="このヒーローのプランは別の場所で更新されました。最新のリビジョンを再読み込みしますか？" />
+    <string id="str_coop_heroplanner_access_denied" text="このヒーローのプランを管理する権限がありません。" />
+    <string id="str_coop_heroplanner_quote_changed" text="リセット条件が変更されました（費用、パーク、所持金、またはリビジョン）。更新された見積もりを確認してください。" />
+    <string id="str_coop_heroplanner_reload" text="再読み込み" />
+    <string id="str_coop_heroplanner_reconnecting" text="サーバーからプランを更新中..." />
+    <string id="str_coop_heroplanner_hist_empty" text="自動育成の実行履歴はまだありません。" />
+    <string id="str_coop_heroplanner_hist_perk" text="パーク選択: {TARGET}（{REASON}）" />
+    <string id="str_coop_heroplanner_hist_attr" text="能力値 {TARGET}: {BEFORE} -&gt; {AFTER}（{REASON}）" />
+    <string id="str_coop_heroplanner_hist_focus" text="フォーカス {TARGET}: {BEFORE} -&gt; {AFTER}（{REASON}）" />
+    <string id="str_coop_heroplanner_hist_reset" text="ブランチリセット: {TARGET}（{PRICE} デナール、{REASON}）" />
+    <string id="str_coop_heroplanner_reason_ordered" text="キュー順" />
+    <string id="str_coop_heroplanner_reason_smart_focus" text="最低学習倍率 {VALUE}" />
+    <string id="str_coop_heroplanner_reason_smart_attr" text="最大合計上昇 +{VALUE}" />
+    <string id="str_coop_heroplanner_reason_planned_perk" text="予定パーク" />
+    <string id="str_coop_heroplanner_reason_confirmed_reset" text="承認済みリセット" />
+    <string id="str_coop_heroplanner_err_unknown_version" text="非対応のファイルバージョンです: {VALUE}" />
+    <string id="str_coop_heroplanner_err_unknown_id" text="不明なゲームIDです: {VALUE}" />
+    <string id="str_coop_heroplanner_err_perk_wrong_skill" text="パーク「{PERK_ID}」はスキル「{EXPECTED_SKILL_ID}」ではなく「{SKILL_ID}」に属しています。" />
+    <string id="str_coop_heroplanner_err_both_alternatives" text="排他的なパークを両方選択することはできません: {PERK_A} と {PERK_B}。" />
+    <string id="str_coop_heroplanner_err_exceeds_limit" text="「{TARGET}」の目標値（{VALUE}）がゲーム上限（{MAX}）を超えています" />
+    <string id="str_coop_heroplanner_err_branch_has_spends" text="ブランチテンプレートに能力値またはフォーカスの手順を含めることはできません。" />
+    <string id="str_coop_heroplanner_err_branch_missing_skill" text="ブランチテンプレートには有効なスキルを指定する必要があります。" />
+    <string id="str_coop_heroplanner_err_build_has_skill" text="フルビルドテンプレートにはブランチスキルを指定しないでください。" />
+    <string id="str_coop_heroplanner_err_parse_failed" text="不正なJSON形式です: {REASON}" />
+    <string id="str_coop_heroplanner_err_io_failed" text="ファイル操作に失敗しました: {REASON}" />
+    <string id="str_coop_heroplanner_err_name_empty" text="テンプレート名は空にできません。" />
+    <string id="str_coop_heroplanner_template_saved" text="テンプレートを保存しました: {NAME}" />
+    <string id="str_coop_heroplanner_template_exported" text="テンプレートをエクスポートしました: {FILE}" />
+    <string id="str_coop_heroplanner_template_imported" text="テンプレートをインポートしました: {NAME}" />
+    <string id="str_coop_heroplanner_no_files_found" text="Import フォルダにテンプレートファイルが見つかりません。" />
+    <string id="str_coop_heroplanner_status_active" text="プラン有効" />
+    <string id="str_coop_heroplanner_status_none" text="プランなし" />
+    <string id="str_coop_heroplanner_err_plan_null" text="プランデータがありません。" />
+    <string id="str_coop_heroplanner_err_plan_empty" text="空のプランは無効です。能力値、フォーカス、またはパークの目標を少なくとも1つ追加してください。" />
+    <string id="str_coop_heroplanner_err_plan_json_invalid" text="プランのJSONデータが不正です。" />
+    <string id="str_coop_heroplanner_err_invalid_spend_mode" text="無効な配分モードです: {MODE}。" />
+    <string id="str_coop_heroplanner_err_unknown_attribute" text="不明な能力値IDです: {ID}。" />
+    <string id="str_coop_heroplanner_err_unknown_skill" text="不明なスキルIDです: {ID}。" />
+    <string id="str_coop_heroplanner_err_unknown_perk" text="不明なパークIDです: {ID}。" />
+    <string id="str_coop_heroplanner_err_attribute_limit" text="能力値「{ID}」の目標値（{TARGET}）がゲーム上限（{MAX}）を超えています。" />
+    <string id="str_coop_heroplanner_err_focus_limit" text="スキル「{ID}」のフォーカス目標値（{TARGET}）がゲーム上限（{MAX}）を超えています。" />
+    <string id="str_coop_heroplanner_err_branch_skill_missing" text="ブランチテンプレートには有効なスキルを指定する必要があります。" />
+    <string id="str_coop_heroplanner_err_build_has_skill_id" text="フルビルドテンプレートにはブランチスキルを指定しないでください。" />
+    <string id="str_coop_heroplanner_err_plan_has_unknown_ids" text="保存されたプランに不明なIDが含まれているため、修正されるまで一時停止されています。" />
+    <string id="str_coop_heroplanner_err_plan_corrupted" text="保存されたプランデータが破損しているため、置き換えられるまで一時停止されています。" />
+    <string id="str_coop_heroplanner_err_access_denied" text="このヒーローのプランを管理する権限がありません。" />
+    <string id="str_coop_heroplanner_err_stale_revision" text="このヒーローのプランは別の場所で更新されました。最新のリビジョンを再読み込みしてください。" />
+    <string id="str_coop_heroplanner_err_reset_skills_empty" text="リセット対象のスキルブランチが選択されていません。" />
+    <string id="str_coop_heroplanner_err_reset_no_owned_perks" text="スキル「{ID}」にはリセットできる習得済みパークがありません。" />
+    <string id="str_coop_heroplanner_err_quote_expired" text="リセット見積もりが見つからないか、期限切れです。新しい見積もりを取得してください。" />
+    <string id="str_coop_heroplanner_err_quote_actor_changed" text="リセット見積もりは別のプレイヤーに紐づいているため確定できません。" />
+    <string id="str_coop_heroplanner_err_insufficient_gold" text="パークリセットを完了するための所持金が不足しています。" />
+    <string id="str_coop_heroplanner_err_reset_execution_failed" text="有料パークリセットを完了できませんでした。" />
+    <string id="str_coop_heroplanner_err_exec_perk_failed" text="予定パークの自動適用に失敗しました。" />
+    <string id="str_coop_heroplanner_err_exec_attr_failed" text="予定された能力値ポイントの自動割り振りに失敗しました。" />
+    <string id="str_coop_heroplanner_err_exec_focus_failed" text="予定されたフォーカスポイントの自動割り振りに失敗しました。" />
+    <string id="str_coop_heroplanner_err_template_name_empty" text="テンプレート名は空にできません。" />
+    <string id="str_coop_heroplanner_err_template_name_conflict" text="「{NAME}」という名前のテンプレートはすでに存在します。" />
+    <string id="str_coop_heroplanner_err_template_not_found" text="テンプレートが見つかりませんでした。" />
+    <string id="str_coop_heroplanner_err_template_invalid_kind" text="無効なテンプレート種別です: {KIND}。" />
+    <string id="str_coop_heroplanner_err_import_corrupted" text="インポートしたテンプレートファイルが破損しているか読み込めません。" />
+    <string id="str_coop_heroplanner_err_import_version" text="非対応のテンプレートファイルバージョンです: {VERSION}。" />
+    <string id="str_coop_heroplanner_err_library_corrupted" text="テンプレートライブラリファイルが破損しているため読み込めません。" />
+    <string id="str_coop_heroplanner_err_library_version" text="非対応のテンプレートライブラリバージョンです: {VERSION}。" />
+    <string id="str_coop_heroplanner_err_io_failure" text="ファイル操作に失敗しました。" />
+  </strings>
+</base>

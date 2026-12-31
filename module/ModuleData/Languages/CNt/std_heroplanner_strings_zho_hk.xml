@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="繁體中文" />
+  </tags>
+  <strings>
+    <string id="str_coop_heroplanner_open_plan" text="成長規劃" />
+    <string id="str_coop_heroplanner_reset_branch" text="重設分支" />
+    <string id="str_coop_heroplanner_unsaved_vanilla_title" text="未儲存的變更" />
+    <string id="str_coop_heroplanner_unsaved_vanilla_body" text="請先套用或取消目前角色畫面中的變更，再開啟成長規劃。" />
+    <string id="str_coop_heroplanner_stale_manual_title" text="英雄已更新" />
+    <string id="str_coop_heroplanner_stale_manual_body" text="在您保留未儲存的手動編輯期間，該英雄的屬性或專精已發生變化。套用變更前請先重新整理英雄檢視。" />
+    <string id="str_coop_heroplanner_refresh_hero" text="重新整理" />
+    <string id="str_coop_heroplanner_pending_save" text="正在儲存規劃..." />
+    <string id="str_coop_heroplanner_coop_blocked" text="HeroPlanner 已停用：Coop v0.1.9 整合無法使用（{REASON}）。" />
+    <string id="str_coop_heroplanner_editor_title" text="成長規劃：{HERO_NAME}" />
+    <string id="str_coop_heroplanner_min_level" text="最低等級：{LEVEL}" />
+    <string id="str_coop_heroplanner_min_level_hint" text="僅按點數預算估算的最低等級，不含浪費點數、出身加成與專精技能門檻；不保證特定英雄可於此等級達成。" />
+    <string id="str_coop_heroplanner_attr_counter" text="屬性：{COUNT}" />
+    <string id="str_coop_heroplanner_focus_counter" text="專注：{COUNT}" />
+    <string id="str_coop_heroplanner_perk_counter" text="專長: {COUNT}" />
+    <string id="str_coop_heroplanner_templates" text="範本" />
+    <string id="str_coop_heroplanner_load_template" text="載入" />
+    <string id="str_coop_heroplanner_save_template" text="另存為範本" />
+    <string id="str_coop_heroplanner_copy_hero" text="以目前英雄為基準" />
+    <string id="str_coop_heroplanner_save_branch" text="儲存分支" />
+    <string id="str_coop_heroplanner_insert_branch" text="插入分支" />
+    <string id="str_coop_heroplanner_select_all_top" text="全選上方" />
+    <string id="str_coop_heroplanner_select_all_bottom" text="全選下方" />
+    <string id="str_coop_heroplanner_clear_branch" text="清除分支" />
+    <string id="str_coop_heroplanner_history" text="歷史紀錄" />
+    <string id="str_coop_heroplanner_remove_plan" text="移除規劃" />
+    <string id="str_coop_heroplanner_cancel" text="取消" />
+    <string id="str_coop_heroplanner_save" text="儲存" />
+    <string id="str_coop_heroplanner_confirm" text="確認" />
+    <string id="str_coop_heroplanner_close" text="關閉" />
+    <string id="str_coop_heroplanner_back" text="返回" />
+    <string id="str_coop_heroplanner_mode_ordered" text="依序" />
+    <string id="str_coop_heroplanner_mode_smart" text="智慧" />
+    <string id="str_coop_heroplanner_attr_queue" text="屬性佇列（{COUNT}）" />
+    <string id="str_coop_heroplanner_focus_queue" text="專注佇列（{COUNT}）" />
+    <string id="str_coop_heroplanner_move_up" text="上移" />
+    <string id="str_coop_heroplanner_move_down" text="下移" />
+    <string id="str_coop_heroplanner_delete" text="刪除" />
+    <string id="str_coop_heroplanner_duplicate" text="複製" />
+    <string id="str_coop_heroplanner_import" text="匯入" />
+    <string id="str_coop_heroplanner_export" text="匯出" />
+    <string id="str_coop_heroplanner_rename" text="重新命名" />
+    <string id="str_coop_heroplanner_replace" text="取代" />
+    <string id="str_coop_heroplanner_perk_unreachable" text="需要技能達到 {REQUIRED}。以目前規劃的屬性與專注，預計上限為 {CEILING}。" />
+    <string id="str_coop_heroplanner_portable_check_title" text="範本相依於英雄現有數值" />
+    <string id="str_coop_heroplanner_portable_check_body" text="部分已規劃專精相依於該英雄已有的屬性或技能等級。是否將英雄目前的實際專注與屬性一併納入範本複本，或返回編輯器？" />
+    <string id="str_coop_heroplanner_portable_include_hero" text="以目前英雄為基準" />
+    <string id="str_coop_heroplanner_discard_title" text="捨棄變更？" />
+    <string id="str_coop_heroplanner_discard_body" text="您有未儲存的草稿修改。確定要捨棄嗎？" />
+    <string id="str_coop_heroplanner_delete_template_title" text="刪除範本？" />
+    <string id="str_coop_heroplanner_delete_template_body" text="確定要刪除範本「{NAME}」嗎？已指派給英雄的規劃不受影響。" />
+    <string id="str_coop_heroplanner_name_conflict_title" text="名稱已存在" />
+    <string id="str_coop_heroplanner_name_conflict_body" text="名為「{NAME}」的範本已存在。要取代它還是選擇其他名稱？" />
+    <string id="str_coop_heroplanner_empty_plan_error" text="無法啟用空白規劃。請至少新增一項屬性、專注或專精目標。" />
+    <string id="str_coop_heroplanner_invalid_plan_error" text="規劃無效：{REASON}" />
+    <string id="str_coop_heroplanner_unknown_ids_warning" text="已儲存的規劃包含未知 ID（{IDS}）。請繼續前修正規劃。" />
+    <string id="str_coop_heroplanner_corrupted_state" text="無法載入已儲存的規劃資料，在被取代前將保持暫停狀態。" />
+    <string id="str_coop_heroplanner_conflict_title" text="專精衝突" />
+    <string id="str_coop_heroplanner_conflict_keep" text="保留" />
+    <string id="str_coop_heroplanner_conflict_reset" text="重設" />
+    <string id="str_coop_heroplanner_reset_confirm_title" text="確認付費重設專精" />
+    <string id="str_coop_heroplanner_reset_warning" text="重設會清空整條技能分支。未勾選的專精不會復原。未使用的專注點與屬性點不會退還。" />
+    <string id="str_coop_heroplanner_reset_branch_line" text="{SKILL}：{COST} 第納爾" />
+    <string id="str_coop_heroplanner_reset_total" text="總費用：{TOTAL} 第納爾 | 剩餘餘額：{BALANCE_AFTER} 第納爾" />
+    <string id="str_coop_heroplanner_reset_insufficient_gold" text="資金不足（需要 {TOTAL}，目前 {GOLD}）。請取消勾選部分分支或取消操作。" />
+    <string id="str_coop_heroplanner_reset_bonus_loss" text="將被移除的永久專精加成：{BONUSES}" />
+    <string id="str_coop_heroplanner_reset_dropped_perks" text="重新計算加成後，以下已規劃專精將變得無法達成並從規劃中移除：{PERKS}" />
+    <string id="str_coop_heroplanner_reset_partial_failure" text="重設提前中止。已完成分支：{COMPLETED}。已支付：{PAID} 第納爾。" />
+    <string id="str_coop_heroplanner_stale_revision" text="該英雄的規劃已在別處更新。是否重新載入最新版本？" />
+    <string id="str_coop_heroplanner_access_denied" text="您沒有權限管理該英雄的規劃。" />
+    <string id="str_coop_heroplanner_quote_changed" text="重設條件已變更（價格、專精、餘額或版本）。請檢視更新後的報價。" />
+    <string id="str_coop_heroplanner_reload" text="重新載入" />
+    <string id="str_coop_heroplanner_reconnecting" text="正在從伺服器重新整理規劃..." />
+    <string id="str_coop_heroplanner_hist_empty" text="尚無自動成長紀錄。" />
+    <string id="str_coop_heroplanner_hist_perk" text="已選專精：{TARGET}（{REASON}）" />
+    <string id="str_coop_heroplanner_hist_attr" text="屬性 {TARGET}：{BEFORE} -&gt; {AFTER}（{REASON}）" />
+    <string id="str_coop_heroplanner_hist_focus" text="專注 {TARGET}：{BEFORE} -&gt; {AFTER}（{REASON}）" />
+    <string id="str_coop_heroplanner_hist_reset" text="分支重設：{TARGET}（{PRICE} 第納爾，{REASON}）" />
+    <string id="str_coop_heroplanner_reason_ordered" text="佇列順序" />
+    <string id="str_coop_heroplanner_reason_smart_focus" text="最低學習倍率 {VALUE}" />
+    <string id="str_coop_heroplanner_reason_smart_attr" text="最高總增益 +{VALUE}" />
+    <string id="str_coop_heroplanner_reason_planned_perk" text="規劃專精" />
+    <string id="str_coop_heroplanner_reason_confirmed_reset" text="已確認重設" />
+    <string id="str_coop_heroplanner_err_unknown_version" text="不支援的檔案版本：{VALUE}" />
+    <string id="str_coop_heroplanner_err_unknown_id" text="未知的遊戲 ID：{VALUE}" />
+    <string id="str_coop_heroplanner_err_perk_wrong_skill" text="專精「{PERK_ID}」屬於技能「{SKILL_ID}」，而非「{EXPECTED_SKILL_ID}」。" />
+    <string id="str_coop_heroplanner_err_both_alternatives" text="不能同時選擇兩個互斥專精：{PERK_A} 與 {PERK_B}。" />
+    <string id="str_coop_heroplanner_err_exceeds_limit" text="「{TARGET}」的目標值（{VALUE}）超過遊戲上限（{MAX}）" />
+    <string id="str_coop_heroplanner_err_branch_has_spends" text="分支範本不能包含屬性或專注配點步驟。" />
+    <string id="str_coop_heroplanner_err_branch_missing_skill" text="分支範本必須指定有效的技能。" />
+    <string id="str_coop_heroplanner_err_build_has_skill" text="完整配點範本不可指定分支技能。" />
+    <string id="str_coop_heroplanner_err_parse_failed" text="無效的 JSON 格式：{REASON}" />
+    <string id="str_coop_heroplanner_err_io_failed" text="檔案操作失敗：{REASON}" />
+    <string id="str_coop_heroplanner_err_name_empty" text="範本名稱不能為空。" />
+    <string id="str_coop_heroplanner_template_saved" text="已儲存範本：{NAME}" />
+    <string id="str_coop_heroplanner_template_exported" text="已匯出範本：{FILE}" />
+    <string id="str_coop_heroplanner_template_imported" text="已匯入範本：{NAME}" />
+    <string id="str_coop_heroplanner_no_files_found" text="在 Import 資料夾中找不到範本檔案。" />
+    <string id="str_coop_heroplanner_status_active" text="規劃已啟用" />
+    <string id="str_coop_heroplanner_status_none" text="無規劃" />
+    <string id="str_coop_heroplanner_err_plan_null" text="缺少規劃資料。" />
+    <string id="str_coop_heroplanner_err_plan_empty" text="規劃不能為空。請至少新增一項屬性、專注或專精目標。" />
+    <string id="str_coop_heroplanner_err_plan_json_invalid" text="規劃 JSON 資料無效。" />
+    <string id="str_coop_heroplanner_err_invalid_spend_mode" text="無效的配點模式：{MODE}。" />
+    <string id="str_coop_heroplanner_err_unknown_attribute" text="未知的屬性 ID：{ID}。" />
+    <string id="str_coop_heroplanner_err_unknown_skill" text="未知的技能 ID：{ID}。" />
+    <string id="str_coop_heroplanner_err_unknown_perk" text="未知的專精 ID：{ID}。" />
+    <string id="str_coop_heroplanner_err_attribute_limit" text="屬性「{ID}」的目標值（{TARGET}）超過遊戲上限（{MAX}）。" />
+    <string id="str_coop_heroplanner_err_focus_limit" text="技能「{ID}」的專注目標值（{TARGET}）超過遊戲上限（{MAX}）。" />
+    <string id="str_coop_heroplanner_err_branch_skill_missing" text="分支範本必須指定有效的技能。" />
+    <string id="str_coop_heroplanner_err_build_has_skill_id" text="完整配點範本不可指定分支技能。" />
+    <string id="str_coop_heroplanner_err_plan_has_unknown_ids" text="已儲存的規劃包含未知 ID，在修正前已暫停。" />
+    <string id="str_coop_heroplanner_err_plan_corrupted" text="已儲存的規劃資料已損毀，在被取代前已暫停。" />
+    <string id="str_coop_heroplanner_err_access_denied" text="您沒有權限管理該英雄的規劃。" />
+    <string id="str_coop_heroplanner_err_stale_revision" text="該英雄的規劃已在別處更新。請重新載入最新版本。" />
+    <string id="str_coop_heroplanner_err_reset_skills_empty" text="未選取任何要重設的技能分支。" />
+    <string id="str_coop_heroplanner_err_reset_no_owned_perks" text="技能「{ID}」沒有可重設的已解鎖專精。" />
+    <string id="str_coop_heroplanner_err_quote_expired" text="找不到重設報價或報價已過期。請重新要求報價。" />
+    <string id="str_coop_heroplanner_err_quote_actor_changed" text="該重設報價屬於其他玩家，無法確認。" />
+    <string id="str_coop_heroplanner_err_insufficient_gold" text="資金不足，無法完成專精重設。" />
+    <string id="str_coop_heroplanner_err_reset_execution_failed" text="無法完成付費專精重設。" />
+    <string id="str_coop_heroplanner_err_exec_perk_failed" text="無法自動套用已規劃的專精。" />
+    <string id="str_coop_heroplanner_err_exec_attr_failed" text="無法自動分配已規劃的屬性點。" />
+    <string id="str_coop_heroplanner_err_exec_focus_failed" text="無法自動分配已規劃的專注點。" />
+    <string id="str_coop_heroplanner_err_template_name_empty" text="範本名稱不能為空。" />
+    <string id="str_coop_heroplanner_err_template_name_conflict" text="名為「{NAME}」的範本已存在。" />
+    <string id="str_coop_heroplanner_err_template_not_found" text="找不到範本。" />
+    <string id="str_coop_heroplanner_err_template_invalid_kind" text="無效的範本類型：{KIND}。" />
+    <string id="str_coop_heroplanner_err_import_corrupted" text="匯入的範本檔案已損毀或無法讀取。" />
+    <string id="str_coop_heroplanner_err_import_version" text="不支援的範本檔案版本：{VERSION}。" />
+    <string id="str_coop_heroplanner_err_library_corrupted" text="範本庫檔案已損毀，無法載入。" />
+    <string id="str_coop_heroplanner_err_library_version" text="不支援的範本庫版本：{VERSION}。" />
+    <string id="str_coop_heroplanner_err_io_failure" text="檔案操作失敗。" />
+  </strings>
+</base>

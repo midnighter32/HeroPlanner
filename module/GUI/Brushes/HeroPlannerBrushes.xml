@@ -1,0 +1,874 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Brushes>
+  <!-- Native-Widget Planned Brushes (used directly on vanilla CharacterDeveloper widgets AND Editor) -->
+  <Brush Name="HeroPlanner.PlannedPerkBrush">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="CharacterDeveloper\character_perk_background" ColorFactor="1.15" Color="#439EFFFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" ColorFactor="1.15" Color="#439EFFFF" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.ConflictPerkBrush">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="CharacterDeveloper\character_perk_background" ColorFactor="1.15" Color="#FF9E43FF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" ColorFactor="1.15" Color="#FF9E43FF" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.SkillPoint.Small.Planned">
+    <Layers>
+      <BrushLayer Name="Empty" Sprite="CharacterDeveloper\focus_point_filled" Color="#439EFFFF" IsHidden="true" />
+      <BrushLayer Name="Full" Sprite="CharacterDeveloper\focus_point_filled" Color="#439EFFFF" IsHidden="true" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Full" Color="#439EFFFF" AlphaFactor="0.95" IsHidden="false" />
+      </Style>
+      <Style Name="Empty">
+        <BrushLayer Name="Empty" Color="#439EFFFF" AlphaFactor="0.95" IsHidden="false" />
+      </Style>
+      <Style Name="Full">
+        <BrushLayer Name="Full" Color="#439EFFFF" AlphaFactor="0.95" IsHidden="false" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.SkillPoint.Big.Planned">
+    <Layers>
+      <BrushLayer Name="Empty" Sprite="CharacterDeveloper\focus_point_big_filled" Color="#439EFFFF" IsHidden="true" />
+      <BrushLayer Name="Full" Sprite="CharacterDeveloper\focus_point_big_filled" Color="#439EFFFF" IsHidden="true" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Full" Color="#439EFFFF" AlphaFactor="0.95" IsHidden="false" />
+      </Style>
+      <Style Name="Empty">
+        <BrushLayer Name="Empty" Color="#439EFFFF" AlphaFactor="0.95" IsHidden="false" />
+      </Style>
+      <Style Name="Full">
+        <BrushLayer Name="Full" Color="#439EFFFF" AlphaFactor="0.95" IsHidden="false" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.AttrInlineDelta.Text" Font="Galahad" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#439EFFFF" TextOutlineAmount="0.01" TextGlowRadius="0" TextBlur="0" TextShadowOffset="1" TextShadowAngle="60" FontSize="28" />
+    </Styles>
+  </Brush>
+
+  <!-- Planned Blue (#439EFF) Focus Pips -->
+  <Brush Name="HeroPlanner.FocusPip.Small.Planned">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="CharacterDeveloper\focus_point_filled" Color="#439EFFFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#439EFFFF" AlphaFactor="0.95" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.FocusPip.Big.Planned">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="CharacterDeveloper\focus_point_big_filled" Color="#439EFFFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#439EFFFF" AlphaFactor="0.95" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.FocusPip.Big.Actual">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="CharacterDeveloper\focus_point_big_filled" Color="#C1914FFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#C1914FFF" AlphaFactor="1.0" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.FocusPip.Big.Empty">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="CharacterDeveloper\focus_point_big_empty" Color="#C1914FFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#C1914FFF" AlphaFactor="0.55" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.FocusMinus.Button">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="StdAssets\minus_button_default" IsHidden="true" />
+      <BrushLayer Name="Hovered" Sprite="StdAssets\minus_button_hover" IsHidden="true" />
+      <BrushLayer Name="Pressed" Sprite="StdAssets\minus_button_pressed" IsHidden="true" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" ColorFactor="1.0" IsHidden="false" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Hovered" ColorFactor="1.2" IsHidden="false" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Pressed" ColorFactor="0.9" IsHidden="false" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" ColorFactor="0.5" AlphaFactor="0.35" IsHidden="false" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <EventSounds>
+        <EventSound EventName="Click" Audio="default" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+
+  <Brush Name="HeroPlanner.FocusPip.Editor.Actual">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="CharacterDeveloper\focus_point_filled" Color="#C1914FFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#C1914FFF" AlphaFactor="1.0" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.FocusPip.Editor.Empty">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="CharacterDeveloper\focus_point_empty" Color="#C1914FFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#C1914FFF" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <!-- Perk Outlines (Overlay) -->
+  <Brush Name="HeroPlanner.PerkOutline.Planned">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="CharacterDeveloper\selected_perk_indicator_hover" Color="#439EFFFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#439EFFFF" ColorFactor="1.15" AlphaFactor="0.95" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.PerkOutline.Conflict">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="CharacterDeveloper\selected_perk_indicator_hover" Color="#FF7B33FF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#FF7B33FF" ColorFactor="1.2" AlphaFactor="0.95" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.PerkShield.Unreachable">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="CharacterDeveloper\character_perk_background" ColorFactor="0.22" AlphaFactor="0.55" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" ColorFactor="0.22" AlphaFactor="0.55" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.PerkSelected.Tint">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="CharacterDeveloper\selected_perk_indicator" Color="#439EFFFF" AlphaFactor="0.7" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#439EFFFF" AlphaFactor="0.7" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.StatusDot.PlanBadge">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteCircle" Color="#439EFFFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#439EFFFF" ColorFactor="1.15" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <!-- Attribute +N Deficit Badge (Overlay) -->
+  <Brush Name="HeroPlanner.AttributeBadge.Background">
+    <Layers>
+      <BrushLayer Name="Fill" Sprite="BlankWhiteSquare_9" Color="#0C2136E8" />
+      <BrushLayer Name="Frame" Sprite="frame_9" Color="#439EFFFF" AlphaFactor="0.85" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Fill" Color="#0C2136E8" />
+        <BrushLayer Name="Frame" Color="#439EFFFF" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.AttributeBadge.Text" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#439EFFFF" TextOutlineAmount="0.1" TextOutlineColor="#000000FF" TextShadowOffset="1" TextShadowAngle="60" FontSize="20" />
+    </Styles>
+  </Brush>
+
+  <!-- Status Dots -->
+  <Brush Name="HeroPlanner.StatusDot.Active">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare" Color="#439EFFFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#439EFFFF" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.StatusDot.Warning">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare" Color="#FF9E3DFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#FF9E3DFF" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <!-- Modal Panels and Cards -->
+  <Brush Name="HeroPlanner.Panel.Backdrop">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare" Color="#000000CC" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#000000CC" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Panel.Window">
+    <Layers>
+      <BrushLayer Name="Background" Sprite="BlankWhiteSquare_9" Color="#17130FF5" />
+      <BrushLayer Name="Frame" Sprite="frame_9" Color="#A68252FF" ExtendLeft="4" ExtendTop="4" ExtendRight="4" ExtendBottom="4" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Background" Color="#17130FF5" />
+        <BrushLayer Name="Frame" Color="#A68252FF" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Panel.SubDialog">
+    <Layers>
+      <BrushLayer Name="Background" Sprite="BlankWhiteSquare_9" Color="#1C1611FC" />
+      <BrushLayer Name="Frame" Sprite="frame_9" Color="#C99B58FF" ExtendLeft="5" ExtendTop="5" ExtendRight="5" ExtendBottom="5" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Background" Color="#1C1611FC" />
+        <BrushLayer Name="Frame" Color="#C99B58FF" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Panel.Section">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#221B15E6" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#221B15E6" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Panel.Card">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#2B231BEE" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#2B231BEE" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Panel.WarningBanner">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#4F2117F0" />
+      <BrushLayer Name="Frame" Sprite="frame_9" Color="#E06A4BFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#4F2117F0" />
+        <BrushLayer Name="Frame" Color="#E06A4BFF" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Panel.InfoBanner">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#102942F0" />
+      <BrushLayer Name="Frame" Sprite="frame_9" Color="#439EFFFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#102942F0" />
+        <BrushLayer Name="Frame" Color="#439EFFFF" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <!-- Buttons -->
+  <Brush Name="HeroPlanner.Button.Primary">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="done_button_9" IsHidden="true" />
+      <BrushLayer Name="Hovered" Sprite="done_button_hover_9" IsHidden="true" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" ColorFactor="1.05" IsHidden="false" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Hovered" ColorFactor="1.15" IsHidden="false" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Hovered" ColorFactor="0.85" IsHidden="false" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Hovered" ColorFactor="1.2" IsHidden="false" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" ColorFactor="0.45" AlphaFactor="0.6" IsHidden="false" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <EventSounds>
+        <EventSound EventName="Click" Audio="panels/next" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Button.Secondary">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="button_default_9" IsHidden="true" />
+      <BrushLayer Name="Hovered" Sprite="button_default_hover_9" IsHidden="true" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" ColorFactor="1.05" IsHidden="false" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Hovered" ColorFactor="1.15" IsHidden="false" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Hovered" ColorFactor="0.8" IsHidden="false" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Hovered" ColorFactor="1.2" IsHidden="false" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" ColorFactor="0.45" AlphaFactor="0.55" IsHidden="false" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <EventSounds>
+        <EventSound EventName="Click" Audio="default" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Button.Danger">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="button_default_9" Color="#D96858FF" IsHidden="true" />
+      <BrushLayer Name="Hovered" Sprite="button_default_hover_9" Color="#FF7C6AFF" IsHidden="true" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#D96858FF" ColorFactor="1.0" IsHidden="false" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Hovered" Color="#FF7C6AFF" ColorFactor="1.15" IsHidden="false" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Hovered" Color="#C45445FF" ColorFactor="0.85" IsHidden="false" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Hovered" Color="#FF7C6AFF" ColorFactor="1.2" IsHidden="false" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" Color="#885550FF" ColorFactor="0.45" AlphaFactor="0.55" IsHidden="false" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <EventSounds>
+        <EventSound EventName="Click" Audio="default" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Button.Toggle">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#2C241CEE" />
+      <BrushLayer Name="Selected" Sprite="BlankWhiteSquare_9" Color="#1A4978FF" IsHidden="true" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#2C241CEE" IsHidden="false" />
+        <BrushLayer Name="Selected" IsHidden="true" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" Color="#3E3226FF" IsHidden="false" />
+        <BrushLayer Name="Selected" IsHidden="true" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" Color="#221B14FF" IsHidden="false" />
+        <BrushLayer Name="Selected" IsHidden="true" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" IsHidden="true" />
+        <BrushLayer Name="Selected" Color="#235E99FF" IsHidden="false" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" Color="#241E18AA" AlphaFactor="0.5" IsHidden="false" />
+        <BrushLayer Name="Selected" IsHidden="true" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <EventSounds>
+        <EventSound EventName="Click" Audio="tab" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Button.Small">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#352B21F0" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#352B21F0" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" Color="#4F4030FF" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" Color="#251E17FF" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" Color="#251F1988" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <EventSounds>
+        <EventSound EventName="Click" Audio="default" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+
+  <!-- Editor Interactive Skill and Perk Cards -->
+  <Brush Name="HeroPlanner.SkillCard.Button">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#282018EE" />
+      <BrushLayer Name="Selected" Sprite="BlankWhiteSquare_9" Color="#173859F5" IsHidden="true" />
+      <BrushLayer Name="Border" Sprite="frame_9" Color="#6E573BFF" AlphaFactor="0.65" />
+      <BrushLayer Name="SelectedBorder" Sprite="frame_9" Color="#439EFFFF" IsHidden="true" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#282018EE" IsHidden="false" />
+        <BrushLayer Name="Selected" IsHidden="true" />
+        <BrushLayer Name="Border" IsHidden="false" />
+        <BrushLayer Name="SelectedBorder" IsHidden="true" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" Color="#382D21F5" IsHidden="false" />
+        <BrushLayer Name="Selected" IsHidden="true" />
+        <BrushLayer Name="Border" Color="#9E7E54FF" IsHidden="false" />
+        <BrushLayer Name="SelectedBorder" IsHidden="true" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" Color="#211A13FF" IsHidden="false" />
+        <BrushLayer Name="Selected" IsHidden="true" />
+        <BrushLayer Name="Border" IsHidden="false" />
+        <BrushLayer Name="SelectedBorder" IsHidden="true" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" IsHidden="true" />
+        <BrushLayer Name="Selected" Color="#173859F5" IsHidden="false" />
+        <BrushLayer Name="Border" IsHidden="true" />
+        <BrushLayer Name="SelectedBorder" Color="#439EFFFF" IsHidden="false" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <EventSounds>
+        <EventSound EventName="Click" Audio="popup" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+
+  <Brush Name="HeroPlanner.PerkCard.Button">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#261F18EE" />
+      <BrushLayer Name="Selected" Sprite="BlankWhiteSquare_9" Color="#143759F5" IsHidden="true" />
+      <BrushLayer Name="Border" Sprite="frame_9" Color="#634F37FF" AlphaFactor="0.7" />
+      <BrushLayer Name="SelectedBorder" Sprite="frame_9" Color="#439EFFFF" IsHidden="true" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#261F18EE" IsHidden="false" />
+        <BrushLayer Name="Selected" IsHidden="true" />
+        <BrushLayer Name="Border" IsHidden="false" />
+        <BrushLayer Name="SelectedBorder" IsHidden="true" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" Color="#372D22F5" IsHidden="false" />
+        <BrushLayer Name="Selected" IsHidden="true" />
+        <BrushLayer Name="Border" Color="#B08A58FF" IsHidden="false" />
+        <BrushLayer Name="SelectedBorder" IsHidden="true" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" Color="#1F1913FF" IsHidden="false" />
+        <BrushLayer Name="Selected" IsHidden="true" />
+        <BrushLayer Name="Border" IsHidden="false" />
+        <BrushLayer Name="SelectedBorder" IsHidden="true" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" IsHidden="true" />
+        <BrushLayer Name="Selected" Color="#143759F5" IsHidden="false" />
+        <BrushLayer Name="Border" IsHidden="true" />
+        <BrushLayer Name="SelectedBorder" Color="#439EFFFF" IsHidden="false" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" Color="#1C1713BB" AlphaFactor="0.55" IsHidden="false" />
+        <BrushLayer Name="Selected" IsHidden="true" />
+        <BrushLayer Name="Border" Color="#4A3E3199" IsHidden="false" />
+        <BrushLayer Name="SelectedBorder" IsHidden="true" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <EventSounds>
+        <EventSound EventName="Click" Audio="panels/skill_new" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+
+  <Brush Name="HeroPlanner.PerkTag.Owned">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#2C4F28EE" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#2C4F28EE" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.PerkTag.Planned">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#1E5894EE" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#1E5894EE" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.PerkTag.Conflict">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#7D241EEE" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#7D241EEE" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.PerkTag.Locked">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#3D3630CC" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#3D3630CC" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <!-- Typography -->
+  <Brush Name="HeroPlanner.Text.Title" Font="Galahad" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#E4C59BFF" TextShadowOffset="1" TextShadowAngle="60" FontSize="30" />
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Text.SectionTitle" Font="Galahad" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#D69846FF" TextShadowOffset="1" TextShadowAngle="60" FontSize="22" />
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Text.Button" Font="Galahad" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#F8E3BEFF" FontSize="20" />
+      <Style Name="Disabled" FontColor="#A09078FF" TextAlphaFactor="0.55" FontSize="20" />
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Text.ButtonSmall" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#F8E3BEFF" FontSize="17" />
+      <Style Name="Disabled" FontColor="#9A8C78FF" TextAlphaFactor="0.5" FontSize="17" />
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Text.Body" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#F1E5D0FF" FontSize="18" />
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Text.BodyCenter" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#F1E5D0FF" FontSize="18" />
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Text.Muted" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Left" TextVerticalAlignment="Top">
+    <Styles>
+      <Style Name="Default" FontColor="#BBA88EFF" FontSize="16" />
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Text.Blue" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#439EFFFF" FontSize="19" />
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Text.BlueLeft" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#439EFFFF" FontSize="18" />
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Text.Gold" Font="Galahad" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#FEC157FF" FontSize="20" />
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Text.Warning" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#FFB566FF" FontSize="18" />
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Text.Error" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#FF7A6AFF" FontSize="18" />
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Text.Tag" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#FFFFFFFF" FontSize="14" />
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Text.PerkLevel" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#F4E1C4EE" TextOutlineAmount="0.2" TextOutlineColor="#000000FF" TextShadowOffset="1" TextShadowAngle="60" FontSize="13" />
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Text.Milestone" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#CDC0ADCC" TextShadowOffset="1" TextShadowAngle="60" FontSize="16" />
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Text.SubtleBlue" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#7CB8F0CC" FontSize="15" />
+    </Styles>
+  </Brush>
+
+  <!-- Planned Blue Bar Fill (shifts amber progress_bar_fill hue by +176 deg to atmospheric steel-blue matching #439EFF perk shields) -->
+  <Brush Name="HeroPlanner.ProgressBar.PlannedFill">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="CharacterDeveloper\progress_bar_fill" HueFactor="176" SaturationFactor="-8" ValueFactor="-4" AlphaFactor="0.92" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" HueFactor="176" SaturationFactor="-8" ValueFactor="-4" AlphaFactor="0.92" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <!-- Native Bannerlord Queue Sidebar Elements -->
+  <Brush Name="HeroPlanner.Queue.Header">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="HeaderCanvas1_9" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" ColorFactor="1.0" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.2" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.9" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <EventSounds>
+        <EventSound EventName="Click" Audio="default" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Queue.Row">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="PartyScreen\upgrade_troops_popup_tuple" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" ColorFactor="1.0" AlphaFactor="0.92" />
+      </Style>
+    </Styles>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Icon.MoveUp">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="StdAssets\expanded" VerticalFlip="true" Color="#E2C89EFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#E2C89EFF" ColorFactor="1.15" AlphaFactor="0.95" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" Color="#FFE39EFF" ColorFactor="1.4" AlphaFactor="1.0" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" Color="#C9A86EFF" ColorFactor="0.85" AlphaFactor="1.0" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" Color="#8C7E6AFF" ColorFactor="0.6" AlphaFactor="0.22" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <EventSounds>
+        <EventSound EventName="Click" Audio="default" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Icon.MoveDown">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="StdAssets\expanded" Color="#E2C89EFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#E2C89EFF" ColorFactor="1.15" AlphaFactor="0.95" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" Color="#FFE39EFF" ColorFactor="1.4" AlphaFactor="1.0" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" Color="#C9A86EFF" ColorFactor="0.85" AlphaFactor="1.0" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" Color="#8C7E6AFF" ColorFactor="0.6" AlphaFactor="0.22" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <EventSounds>
+        <EventSound EventName="Click" Audio="default" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Icon.Remove">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="StdAssets\close_button_flat" Color="#F08B78FF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#F08B78FF" ColorFactor="1.35" AlphaFactor="0.95" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" Color="#FFA594FF" ColorFactor="1.5" AlphaFactor="1.0" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" Color="#C96555FF" ColorFactor="0.9" AlphaFactor="1.0" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" Color="#806860FF" AlphaFactor="0.25" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <EventSounds>
+        <EventSound EventName="Click" Audio="default" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+
+  <Brush Name="HeroPlanner.Button.Tiny">
+    <Layers>
+      <BrushLayer Name="Background" Sprite="BlankWhiteSquare_9" Color="#1F1710B8" />
+      <BrushLayer Name="Frame" Sprite="frame_9" Color="#9E7C4DAA" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Background" Color="#1F1710B8" />
+        <BrushLayer Name="Frame" Color="#9E7C4DAA" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Background" Color="#4C3A26F0" />
+        <BrushLayer Name="Frame" Color="#E8C078FF" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Background" Color="#17110CFF" />
+        <BrushLayer Name="Frame" Color="#B58E58FF" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Background" Color="#1A140E55" AlphaFactor="0.25" />
+        <BrushLayer Name="Frame" Color="#59483355" AlphaFactor="0.25" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <EventSounds>
+        <EventSound EventName="Click" Audio="default" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+</Brushes>

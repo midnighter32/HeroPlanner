@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Prefab>
+  <Window>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="true">
+      <Children>
+        <!-- Anchored "Development Plan" Button positioned cleanly outside TopPanelParent right border -->
+        <Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="42" HorizontalAlignment="Left" VerticalAlignment="Top" PositionXOffset="@OpenPlanX" PositionYOffset="@OpenPlanY" IsVisible="@IsOverlayVisible" DoNotAcceptEvents="true">
+          <Children>
+            <ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" DoNotAcceptEvents="true">
+              <Children>
+                <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="252" SuggestedHeight="42" Brush="HeroPlanner.Button.Secondary" Command.Click="ExecuteOpenPlan" IsEnabled="@CanOpenPlan" DoNotPassEventsToChildren="true" UpdateChildrenStates="true">
+                  <Children>
+                    <ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" VerticalAlignment="Center" StackLayout.LayoutMethod="HorizontalLeftToRight" DoNotAcceptEvents="true" DoNotPassEventsToChildren="true">
+                      <Children>
+                        <BrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="8" SuggestedHeight="8" VerticalAlignment="Center" MarginRight="8" Brush="HeroPlanner.StatusDot.PlanBadge" IsVisible="@HasActivePlan" DoNotAcceptEvents="true" />
+                        <BrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="8" SuggestedHeight="8" VerticalAlignment="Center" MarginRight="8" Brush="HeroPlanner.StatusDot.Warning" IsVisible="@HasPlanWarning" DoNotAcceptEvents="true" />
+                        <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush="HeroPlanner.Text.Button" Text="@OpenPlanText" DoNotAcceptEvents="true" />
+                      </Children>
+                    </ListPanel>
+                    <HintWidget DataSource="{OpenPlanHint}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" />
+                  </Children>
+                </ButtonWidget>
+
+                <BrushWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="34" VerticalAlignment="Center" MarginLeft="8" Brush="HeroPlanner.Panel.InfoBanner" IsVisible="@IsRequestInFlight" DoNotAcceptEvents="true">
+                  <Children>
+                    <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="10" MarginRight="10" Brush="HeroPlanner.Text.Blue" Text="@PendingSaveText" DoNotAcceptEvents="true" />
+                  </Children>
+                </BrushWidget>
+              </Children>
+            </ListPanel>
+          </Children>
+        </Widget>
+
+        <!-- Anchored "Reset Branch" Button near inspected skill focus bar (visible ONLY when inspected skill has a perk conflict) -->
+        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="195" SuggestedHeight="40" HorizontalAlignment="Left" VerticalAlignment="Top" PositionXOffset="@ResetBranchX" PositionYOffset="@ResetBranchY" Brush="HeroPlanner.Button.Danger" Command.Click="ExecuteResetCurrentBranch" IsVisible="@CanShowResetBranch" IsEnabled="@CanClickResetBranch" DoNotPassEventsToChildren="true" UpdateChildrenStates="true">
+          <Children>
+            <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="8" MarginRight="8" Brush="HeroPlanner.Text.Button" Text="@ResetBranchText" DoNotAcceptEvents="true" />
+            <HintWidget DataSource="{ResetBranchHint}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" />
+          </Children>
+        </ButtonWidget>
+
+        <!-- Stale Manual Edits Warning Banner -->
+        <BrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="640" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="158" Brush="HeroPlanner.Panel.WarningBanner" IsVisible="@HasStaleManualEdits">
+          <Children>
+            <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginLeft="14" MarginRight="14" MarginTop="8" MarginBottom="8" StackLayout.LayoutMethod="HorizontalLeftToRight">
+              <Children>
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" MarginRight="12" Brush="HeroPlanner.Text.Warning" Text="@StaleManualWarningText" />
+                <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="135" SuggestedHeight="34" VerticalAlignment="Center" Brush="HeroPlanner.Button.Secondary" Command.Click="ExecuteRefreshStaleHero" DoNotPassEventsToChildren="true" UpdateChildrenStates="true">
+                  <Children>
+                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="HeroPlanner.Text.ButtonSmall" Text="@RefreshHeroText" DoNotAcceptEvents="true" />
+                  </Children>
+                </ButtonWidget>
+              </Children>
+            </ListPanel>
+          </Children>
+        </BrushWidget>
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

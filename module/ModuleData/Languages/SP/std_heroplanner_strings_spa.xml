@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Español (LA)" />
+  </tags>
+  <strings>
+    <string id="str_coop_heroplanner_open_plan" text="Plan de desarrollo" />
+    <string id="str_coop_heroplanner_reset_branch" text="Restablecer rama" />
+    <string id="str_coop_heroplanner_unsaved_vanilla_title" text="Cambios sin guardar" />
+    <string id="str_coop_heroplanner_unsaved_vanilla_body" text="Aplica o cancela los cambios actuales en la pantalla de Personaje antes de abrir el Plan de desarrollo." />
+    <string id="str_coop_heroplanner_stale_manual_title" text="Héroe actualizado" />
+    <string id="str_coop_heroplanner_stale_manual_body" text="Las estadísticas o ventajas de este héroe cambiaron mientras tenías ediciones manuales sin guardar. Actualiza la vista del héroe antes de aplicar los cambios." />
+    <string id="str_coop_heroplanner_refresh_hero" text="Actualizar" />
+    <string id="str_coop_heroplanner_pending_save" text="Guardando plan..." />
+    <string id="str_coop_heroplanner_coop_blocked" text="HeroPlanner deshabilitado: integración con Coop v0.1.9 no disponible ({REASON})." />
+    <string id="str_coop_heroplanner_editor_title" text="Plan de desarrollo: {HERO_NAME}" />
+    <string id="str_coop_heroplanner_min_level" text="Nivel mín.: {LEVEL}" />
+    <string id="str_coop_heroplanner_min_level_hint" text="Nivel mínimo calculado solo por presupuesto de puntos, excluyendo puntos desperdiciados, bonificaciones de origen y umbrales de habilidad de ventajas. No está garantizado para un héroe específico." />
+    <string id="str_coop_heroplanner_attr_counter" text="Atributos: {COUNT}" />
+    <string id="str_coop_heroplanner_focus_counter" text="Enfoque: {COUNT}" />
+    <string id="str_coop_heroplanner_perk_counter" text="Ventajas: {COUNT}" />
+    <string id="str_coop_heroplanner_templates" text="Plantillas" />
+    <string id="str_coop_heroplanner_load_template" text="Cargar" />
+    <string id="str_coop_heroplanner_save_template" text="Guardar como plantilla" />
+    <string id="str_coop_heroplanner_copy_hero" text="Basar en héroe" />
+    <string id="str_coop_heroplanner_save_branch" text="Guardar rama" />
+    <string id="str_coop_heroplanner_insert_branch" text="Insertar rama" />
+    <string id="str_coop_heroplanner_select_all_top" text="Todas arriba" />
+    <string id="str_coop_heroplanner_select_all_bottom" text="Todas abajo" />
+    <string id="str_coop_heroplanner_clear_branch" text="Limpiar rama" />
+    <string id="str_coop_heroplanner_history" text="Historial" />
+    <string id="str_coop_heroplanner_remove_plan" text="Quitar plan" />
+    <string id="str_coop_heroplanner_cancel" text="Cancelar" />
+    <string id="str_coop_heroplanner_save" text="Guardar" />
+    <string id="str_coop_heroplanner_confirm" text="Confirmar" />
+    <string id="str_coop_heroplanner_close" text="Cerrar" />
+    <string id="str_coop_heroplanner_back" text="Volver" />
+    <string id="str_coop_heroplanner_mode_ordered" text="En orden" />
+    <string id="str_coop_heroplanner_mode_smart" text="Inteligente" />
+    <string id="str_coop_heroplanner_attr_queue" text="Cola de atributos ({COUNT})" />
+    <string id="str_coop_heroplanner_focus_queue" text="Cola de enfoque ({COUNT})" />
+    <string id="str_coop_heroplanner_move_up" text="Subir" />
+    <string id="str_coop_heroplanner_move_down" text="Bajar" />
+    <string id="str_coop_heroplanner_delete" text="Eliminar" />
+    <string id="str_coop_heroplanner_duplicate" text="Duplicar" />
+    <string id="str_coop_heroplanner_import" text="Importar" />
+    <string id="str_coop_heroplanner_export" text="Exportar" />
+    <string id="str_coop_heroplanner_rename" text="Renombrar" />
+    <string id="str_coop_heroplanner_replace" text="Reemplazar" />
+    <string id="str_coop_heroplanner_perk_unreachable" text="Requiere habilidad {REQUIRED}. El límite proyectado es {CEILING} con el atributo y enfoque planeados actuales." />
+    <string id="str_coop_heroplanner_portable_check_title" text="La plantilla depende de los valores del héroe" />
+    <string id="str_coop_heroplanner_portable_check_body" text="Algunas ventajas planeadas dependen de las estadísticas o niveles de habilidad actuales de este héroe. ¿Incluir el enfoque y los atributos reales del héroe en la copia de la plantilla o volver al editor?" />
+    <string id="str_coop_heroplanner_portable_include_hero" text="Basar en héroe" />
+    <string id="str_coop_heroplanner_discard_title" text="¿Descartar cambios?" />
+    <string id="str_coop_heroplanner_discard_body" text="Tienes ediciones de borrador sin guardar. ¿Deseas descartarlas?" />
+    <string id="str_coop_heroplanner_delete_template_title" text="¿Eliminar plantilla?" />
+    <string id="str_coop_heroplanner_delete_template_body" text="¿Eliminar la plantilla '{NAME}'? Los planes ya asignados a los héroes no se verán afectados." />
+    <string id="str_coop_heroplanner_name_conflict_title" text="El nombre ya existe" />
+    <string id="str_coop_heroplanner_name_conflict_body" text="Ya existe una plantilla llamada '{NAME}'. ¿Reemplazarla o elegir otro nombre?" />
+    <string id="str_coop_heroplanner_empty_plan_error" text="No se puede activar un plan vacío. Agrega al menos un objetivo de atributo, enfoque o ventaja." />
+    <string id="str_coop_heroplanner_invalid_plan_error" text="El plan no es válido: {REASON}" />
+    <string id="str_coop_heroplanner_unknown_ids_warning" text="El plan guardado contiene IDs desconocidos ({IDS}). Corrige el plan antes de continuar." />
+    <string id="str_coop_heroplanner_corrupted_state" text="No se pudieron cargar los datos guardados del plan y permanecerá en pausa hasta que se reemplace." />
+    <string id="str_coop_heroplanner_conflict_title" text="Conflictos de ventajas" />
+    <string id="str_coop_heroplanner_conflict_keep" text="Conservar" />
+    <string id="str_coop_heroplanner_conflict_reset" text="Restablecer" />
+    <string id="str_coop_heroplanner_reset_confirm_title" text="Confirmar restablecimiento pago de ventajas" />
+    <string id="str_coop_heroplanner_reset_warning" text="Al restablecer se borra toda la rama de habilidad. Las ventajas sin marcar no se restaurarán. Los puntos de enfoque y atributo sin gastar no se reembolsan." />
+    <string id="str_coop_heroplanner_reset_branch_line" text="{SKILL}: {COST} denares" />
+    <string id="str_coop_heroplanner_reset_total" text="Costo total: {TOTAL} denares | Saldo restante: {BALANCE_AFTER} denares" />
+    <string id="str_coop_heroplanner_reset_insufficient_gold" text="Oro insuficiente (se necesitan {TOTAL}, tienes {GOLD}). Desmarca ramas o cancela." />
+    <string id="str_coop_heroplanner_reset_bonus_loss" text="Bonificaciones permanentes de ventajas eliminadas: {BONUSES}" />
+    <string id="str_coop_heroplanner_reset_dropped_perks" text="Tras recalcular las bonificaciones, estas ventajas planeadas se vuelven inalcanzables y se quitarán del plan: {PERKS}" />
+    <string id="str_coop_heroplanner_reset_partial_failure" text="El restablecimiento se detuvo antes de terminar. Ramas completadas: {COMPLETED}. Pagado: {PAID} denares." />
+    <string id="str_coop_heroplanner_stale_revision" text="El plan de este héroe se actualizó en otro lugar. ¿Recargar la última revisión?" />
+    <string id="str_coop_heroplanner_access_denied" text="No tienes permiso para administrar el plan de este héroe." />
+    <string id="str_coop_heroplanner_quote_changed" text="Las condiciones del restablecimiento cambiaron (precios, ventajas, saldo o revisión). Revisa el presupuesto actualizado." />
+    <string id="str_coop_heroplanner_reload" text="Recargar" />
+    <string id="str_coop_heroplanner_reconnecting" text="Actualizando plan desde el servidor..." />
+    <string id="str_coop_heroplanner_hist_empty" text="Aún no se han registrado acciones de progresión automática." />
+    <string id="str_coop_heroplanner_hist_perk" text="Ventaja seleccionada: {TARGET} ({REASON})" />
+    <string id="str_coop_heroplanner_hist_attr" text="Atributo {TARGET}: {BEFORE} -&gt; {AFTER} ({REASON})" />
+    <string id="str_coop_heroplanner_hist_focus" text="Enfoque {TARGET}: {BEFORE} -&gt; {AFTER} ({REASON})" />
+    <string id="str_coop_heroplanner_hist_reset" text="Rama restablecida: {TARGET} ({PRICE} denares, {REASON})" />
+    <string id="str_coop_heroplanner_reason_ordered" text="orden de la cola" />
+    <string id="str_coop_heroplanner_reason_smart_focus" text="menor factor de aprendizaje {VALUE}" />
+    <string id="str_coop_heroplanner_reason_smart_attr" text="mayor ganancia total +{VALUE}" />
+    <string id="str_coop_heroplanner_reason_planned_perk" text="ventaja planeada" />
+    <string id="str_coop_heroplanner_reason_confirmed_reset" text="restablecimiento confirmado" />
+    <string id="str_coop_heroplanner_err_unknown_version" text="Versión de archivo no compatible: {VALUE}" />
+    <string id="str_coop_heroplanner_err_unknown_id" text="ID de juego desconocido: {VALUE}" />
+    <string id="str_coop_heroplanner_err_perk_wrong_skill" text="La ventaja '{PERK_ID}' pertenece a la habilidad '{SKILL_ID}', no a '{EXPECTED_SKILL_ID}'." />
+    <string id="str_coop_heroplanner_err_both_alternatives" text="No se pueden seleccionar ambas ventajas alternativas: {PERK_A} y {PERK_B}." />
+    <string id="str_coop_heroplanner_err_exceeds_limit" text="El objetivo para '{TARGET}' ({VALUE}) supera el límite del juego ({MAX})" />
+    <string id="str_coop_heroplanner_err_branch_has_spends" text="Una plantilla de rama no puede contener pasos de atributo ni de enfoque." />
+    <string id="str_coop_heroplanner_err_branch_missing_skill" text="Una plantilla de rama debe especificar una habilidad válida." />
+    <string id="str_coop_heroplanner_err_build_has_skill" text="Una plantilla completa no debe especificar una habilidad de rama." />
+    <string id="str_coop_heroplanner_err_parse_failed" text="Formato JSON no válido: {REASON}" />
+    <string id="str_coop_heroplanner_err_io_failed" text="Error en la operación de archivo: {REASON}" />
+    <string id="str_coop_heroplanner_err_name_empty" text="El nombre de la plantilla no puede estar vacío." />
+    <string id="str_coop_heroplanner_template_saved" text="Plantilla guardada: {NAME}" />
+    <string id="str_coop_heroplanner_template_exported" text="Plantilla exportada: {FILE}" />
+    <string id="str_coop_heroplanner_template_imported" text="Plantilla importada: {NAME}" />
+    <string id="str_coop_heroplanner_no_files_found" text="No se encontraron archivos de plantilla en la carpeta Import." />
+    <string id="str_coop_heroplanner_status_active" text="Plan activo" />
+    <string id="str_coop_heroplanner_status_none" text="Sin plan" />
+    <string id="str_coop_heroplanner_err_plan_null" text="Faltan los datos del plan." />
+    <string id="str_coop_heroplanner_err_plan_empty" text="El plan no puede estar vacío. Agrega al menos un objetivo de atributo, enfoque o ventaja." />
+    <string id="str_coop_heroplanner_err_plan_json_invalid" text="Datos JSON del plan no válidos." />
+    <string id="str_coop_heroplanner_err_invalid_spend_mode" text="Modo de distribución no válido: {MODE}." />
+    <string id="str_coop_heroplanner_err_unknown_attribute" text="ID de atributo desconocido: {ID}." />
+    <string id="str_coop_heroplanner_err_unknown_skill" text="ID de habilidad desconocido: {ID}." />
+    <string id="str_coop_heroplanner_err_unknown_perk" text="ID de ventaja desconocido: {ID}." />
+    <string id="str_coop_heroplanner_err_attribute_limit" text="El objetivo para el atributo '{ID}' ({TARGET}) supera el límite del juego ({MAX})." />
+    <string id="str_coop_heroplanner_err_focus_limit" text="El objetivo de enfoque para la habilidad '{ID}' ({TARGET}) supera el límite del juego ({MAX})." />
+    <string id="str_coop_heroplanner_err_branch_skill_missing" text="Una plantilla de rama debe especificar una habilidad válida." />
+    <string id="str_coop_heroplanner_err_build_has_skill_id" text="Una plantilla completa no debe especificar una habilidad de rama." />
+    <string id="str_coop_heroplanner_err_plan_has_unknown_ids" text="El plan guardado contiene IDs desconocidos y permanece en pausa hasta que se corrija." />
+    <string id="str_coop_heroplanner_err_plan_corrupted" text="Los datos guardados del plan están dañados y en pausa hasta que se reemplacen." />
+    <string id="str_coop_heroplanner_err_access_denied" text="No tienes permiso para administrar el plan de este héroe." />
+    <string id="str_coop_heroplanner_err_stale_revision" text="El plan de este héroe se actualizó en otro lugar. Recarga la última revisión." />
+    <string id="str_coop_heroplanner_err_reset_skills_empty" text="No se seleccionó ninguna rama de habilidad para restablecer." />
+    <string id="str_coop_heroplanner_err_reset_no_owned_perks" text="La habilidad '{ID}' no tiene ventajas desbloqueadas para restablecer." />
+    <string id="str_coop_heroplanner_err_quote_expired" text="No se encontró el presupuesto de restablecimiento o ha caducado. Solicita un nuevo presupuesto." />
+    <string id="str_coop_heroplanner_err_quote_actor_changed" text="El presupuesto de restablecimiento pertenece a otro jugador y no puede confirmarse." />
+    <string id="str_coop_heroplanner_err_insufficient_gold" text="Oro insuficiente para completar el restablecimiento de ventajas." />
+    <string id="str_coop_heroplanner_err_reset_execution_failed" text="No se pudo completar el restablecimiento pago de ventajas." />
+    <string id="str_coop_heroplanner_err_exec_perk_failed" text="No se pudo aplicar automáticamente una ventaja planeada." />
+    <string id="str_coop_heroplanner_err_exec_attr_failed" text="No se pudo asignar automáticamente un punto de atributo planeado." />
+    <string id="str_coop_heroplanner_err_exec_focus_failed" text="No se pudo asignar automáticamente un punto de enfoque planeado." />
+    <string id="str_coop_heroplanner_err_template_name_empty" text="El nombre de la plantilla no puede estar vacío." />
+    <string id="str_coop_heroplanner_err_template_name_conflict" text="Ya existe una plantilla llamada '{NAME}'." />
+    <string id="str_coop_heroplanner_err_template_not_found" text="No se encontró la plantilla." />
+    <string id="str_coop_heroplanner_err_template_invalid_kind" text="Tipo de plantilla no válido: {KIND}." />
+    <string id="str_coop_heroplanner_err_import_corrupted" text="El archivo de plantilla importado está dañado o es ilegible." />
+    <string id="str_coop_heroplanner_err_import_version" text="Versión de archivo de plantilla no compatible: {VERSION}." />
+    <string id="str_coop_heroplanner_err_library_corrupted" text="El archivo de la biblioteca de plantillas está dañado y no se puede cargar." />
+    <string id="str_coop_heroplanner_err_library_version" text="Versión de biblioteca de plantillas no compatible: {VERSION}." />
+    <string id="str_coop_heroplanner_err_io_failure" text="Error en la operación de archivo." />
+  </strings>
+</base>
